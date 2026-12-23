@@ -1,0 +1,407 @@
+{
+  "run_id": "f71d00bf-76b1-41c3-9e69-954fdae076fe",
+  "dataset_id": "5086bc1c855c4b0718bd878669c3b740b8d22b1ac07c4da059720c4477c55634",
+  "model": "llama3.2:3b",
+  "endpoint": "http://127.0.0.1:11434",
+  "options": {
+    "temperature": 0,
+    "seed": 23,
+    "num_ctx": 4096,
+    "num_predict": 100
+  },
+  "prompt_version": 1,
+  "planned": 20,
+  "status": "complete",
+  "started_at": "2026-12-23T11:43:14.517927+00:00",
+  "replies": [
+    {
+      "question_id": "Q01",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: How many failed SSH password entries from 203.0.113.238 appear?\n\nLog records:\n1: 2026-01-01T08:00:10+00:00 edge-1 sshd[2101]: Failed password for sam from 198.51.100.22 port 41001 ssh2\n2: 2026-01-01T08:00:11+00:00 edge-1 sshd[2102]: Accepted password for maya from 198.51.100.69 port 41002 ssh2\n3: 2026-01-01T08:00:12+00:00 edge-1 sshd[2103]: Accepted password for li from 198.51.100.213 port 41003 ssh2\n4: 2026-01-01T08:00:18+00:00 edge-1 sshd[2104]: Accepted password for ravi from 198.51.100.5 port 41004 ssh2\n5: 2026-01-01T08:00:29+00:00 edge-1 sshd[2105]: Accepted password for sam from 198.51.100.114 port 41005 ssh2\n6: 2026-01-01T08:00:30+00:00 edge-1 sshd[2106]: Failed password for ravi from 203.0.113.238 port 41006 ssh2\n7: 2026-01-01T08:00:42+00:00 edge-1 sshd[2107]: Failed password for li from 198.51.100.98 port 41007 ssh2\n8: 2026-01-01T08:00:49+00:00 edge-1 sshd[2108]: Failed password for ravi from 203.0.113.238 port 41008 ssh2\n9: 2026-01-01T08:01:08+00:00 edge-1 sshd[2109]: Failed password for ravi from 203.0.113.238 port 41009 ssh2\n10: 2026-01-01T08:01:16+00:00 edge-1 sshd[2110]: Accepted password for li from 198.51.100.34 port 41010 ssh2\n11: 2026-01-01T08:01:27+00:00 edge-1 sshd[2111]: Failed password for ravi from 203.0.113.238 port 41011 ssh2\n12: 2026-01-01T08:01:33+00:00 edge-1 sshd[2112]: Failed password for maya from 198.51.100.109 port 41012 ssh2\n13: 2026-01-01T08:01:46+00:00 edge-1 sshd[2113]: Failed password for ravi from 203.0.113.238 port 41013 ssh2\n14: 2026-01-01T08:01:50+00:00 edge-1 sshd[2114]: Accepted password for li from 198.51.100.159 port 41014 ssh2\n15: 2026-01-01T08:02:05+00:00 edge-1 sshd[2115]: Failed password for ravi from 203.0.113.238 port 41015 ssh2\n16: 2026-01-01T08:02:09+00:00 edge-1 sshd[2116]: Failed password for li from 198.51.100.117 port 41016 ssh2\n17: 2026-01-01T08:02:15+00:00 edge-1 sshd[2117]: Accepted password for sam from 198.51.100.57 port 41017 ssh2\n18: 2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2\n19: 2026-01-01T08:02:27+00:00 edge-1 sshd[2119]: Failed password for ravi from 198.51.100.92 port 41019 ssh2\n20: 2026-01-01T08:02:48+00:00 edge-1 sshd[2120]: Accepted password for maya from 198.51.100.186 port 41020 ssh2\n21: 2026-01-01T08:03:13+00:00 edge-1 sshd[2121]: Accepted password for sam from 198.51.100.4 port 41021 ssh2\n22: 2026-01-01T08:03:50+00:00 edge-1 sshd[2122]: Accepted password for li from 198.51.100.50 port 41022 ssh2\n23: 2026-01-01T08:04:02+00:00 edge-1 sshd[2123]: Failed password for maya from 198.51.100.79 port 41023 ssh2\n24: 2026-01-01T08:04:49+00:00 edge-1 sshd[2124]: Failed password for ravi from 198.51.100.152 port 41024 ssh2\n25: 2026-01-01T08:04:53+00:00 edge-1 sshd[2125]: Failed password for ravi from 198.51.100.136 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": \"8\"}",
+      "normalized": null,
+      "prompt_tokens": 1303,
+      "completion_tokens": 7,
+      "verdict": "unparseable",
+      "duration_seconds": 13.517
+    },
+    {
+      "question_id": "Q02",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which source IP generated at least four failed SSH password attempts?\n\nLog records:\n1: 2026-01-01T08:00:10+00:00 edge-1 sshd[2101]: Failed password for sam from 198.51.100.22 port 41001 ssh2\n2: 2026-01-01T08:00:11+00:00 edge-1 sshd[2102]: Accepted password for maya from 198.51.100.69 port 41002 ssh2\n3: 2026-01-01T08:00:12+00:00 edge-1 sshd[2103]: Accepted password for li from 198.51.100.213 port 41003 ssh2\n4: 2026-01-01T08:00:18+00:00 edge-1 sshd[2104]: Accepted password for ravi from 198.51.100.5 port 41004 ssh2\n5: 2026-01-01T08:00:29+00:00 edge-1 sshd[2105]: Accepted password for sam from 198.51.100.114 port 41005 ssh2\n6: 2026-01-01T08:00:30+00:00 edge-1 sshd[2106]: Failed password for ravi from 203.0.113.238 port 41006 ssh2\n7: 2026-01-01T08:00:42+00:00 edge-1 sshd[2107]: Failed password for li from 198.51.100.98 port 41007 ssh2\n8: 2026-01-01T08:00:49+00:00 edge-1 sshd[2108]: Failed password for ravi from 203.0.113.238 port 41008 ssh2\n9: 2026-01-01T08:01:08+00:00 edge-1 sshd[2109]: Failed password for ravi from 203.0.113.238 port 41009 ssh2\n10: 2026-01-01T08:01:16+00:00 edge-1 sshd[2110]: Accepted password for li from 198.51.100.34 port 41010 ssh2\n11: 2026-01-01T08:01:27+00:00 edge-1 sshd[2111]: Failed password for ravi from 203.0.113.238 port 41011 ssh2\n12: 2026-01-01T08:01:33+00:00 edge-1 sshd[2112]: Failed password for maya from 198.51.100.109 port 41012 ssh2\n13: 2026-01-01T08:01:46+00:00 edge-1 sshd[2113]: Failed password for ravi from 203.0.113.238 port 41013 ssh2\n14: 2026-01-01T08:01:50+00:00 edge-1 sshd[2114]: Accepted password for li from 198.51.100.159 port 41014 ssh2\n15: 2026-01-01T08:02:05+00:00 edge-1 sshd[2115]: Failed password for ravi from 203.0.113.238 port 41015 ssh2\n16: 2026-01-01T08:02:09+00:00 edge-1 sshd[2116]: Failed password for li from 198.51.100.117 port 41016 ssh2\n17: 2026-01-01T08:02:15+00:00 edge-1 sshd[2117]: Accepted password for sam from 198.51.100.57 port 41017 ssh2\n18: 2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2\n19: 2026-01-01T08:02:27+00:00 edge-1 sshd[2119]: Failed password for ravi from 198.51.100.92 port 41019 ssh2\n20: 2026-01-01T08:02:48+00:00 edge-1 sshd[2120]: Accepted password for maya from 198.51.100.186 port 41020 ssh2\n21: 2026-01-01T08:03:13+00:00 edge-1 sshd[2121]: Accepted password for sam from 198.51.100.4 port 41021 ssh2\n22: 2026-01-01T08:03:50+00:00 edge-1 sshd[2122]: Accepted password for li from 198.51.100.50 port 41022 ssh2\n23: 2026-01-01T08:04:02+00:00 edge-1 sshd[2123]: Failed password for maya from 198.51.100.79 port 41023 ssh2\n24: 2026-01-01T08:04:49+00:00 edge-1 sshd[2124]: Failed password for ravi from 198.51.100.152 port 41024 ssh2\n25: 2026-01-01T08:04:53+00:00 edge-1 sshd[2125]: Failed password for ravi from 198.51.100.136 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\n  \"answer\": \"198.51.100.22\"\n}",
+      "normalized": "198.51.100.22",
+      "prompt_tokens": 1298,
+      "completion_tokens": 16,
+      "verdict": "incorrect",
+      "duration_seconds": 7.534
+    },
+    {
+      "question_id": "Q03",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the first timestamp of the failed SSH password entries from 203.0.113.238? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 2026-01-01T08:00:10+00:00 edge-1 sshd[2101]: Failed password for sam from 198.51.100.22 port 41001 ssh2\n2: 2026-01-01T08:00:11+00:00 edge-1 sshd[2102]: Accepted password for maya from 198.51.100.69 port 41002 ssh2\n3: 2026-01-01T08:00:12+00:00 edge-1 sshd[2103]: Accepted password for li from 198.51.100.213 port 41003 ssh2\n4: 2026-01-01T08:00:18+00:00 edge-1 sshd[2104]: Accepted password for ravi from 198.51.100.5 port 41004 ssh2\n5: 2026-01-01T08:00:29+00:00 edge-1 sshd[2105]: Accepted password for sam from 198.51.100.114 port 41005 ssh2\n6: 2026-01-01T08:00:30+00:00 edge-1 sshd[2106]: Failed password for ravi from 203.0.113.238 port 41006 ssh2\n7: 2026-01-01T08:00:42+00:00 edge-1 sshd[2107]: Failed password for li from 198.51.100.98 port 41007 ssh2\n8: 2026-01-01T08:00:49+00:00 edge-1 sshd[2108]: Failed password for ravi from 203.0.113.238 port 41008 ssh2\n9: 2026-01-01T08:01:08+00:00 edge-1 sshd[2109]: Failed password for ravi from 203.0.113.238 port 41009 ssh2\n10: 2026-01-01T08:01:16+00:00 edge-1 sshd[2110]: Accepted password for li from 198.51.100.34 port 41010 ssh2\n11: 2026-01-01T08:01:27+00:00 edge-1 sshd[2111]: Failed password for ravi from 203.0.113.238 port 41011 ssh2\n12: 2026-01-01T08:01:33+00:00 edge-1 sshd[2112]: Failed password for maya from 198.51.100.109 port 41012 ssh2\n13: 2026-01-01T08:01:46+00:00 edge-1 sshd[2113]: Failed password for ravi from 203.0.113.238 port 41013 ssh2\n14: 2026-01-01T08:01:50+00:00 edge-1 sshd[2114]: Accepted password for li from 198.51.100.159 port 41014 ssh2\n15: 2026-01-01T08:02:05+00:00 edge-1 sshd[2115]: Failed password for ravi from 203.0.113.238 port 41015 ssh2\n16: 2026-01-01T08:02:09+00:00 edge-1 sshd[2116]: Failed password for li from 198.51.100.117 port 41016 ssh2\n17: 2026-01-01T08:02:15+00:00 edge-1 sshd[2117]: Accepted password for sam from 198.51.100.57 port 41017 ssh2\n18: 2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2\n19: 2026-01-01T08:02:27+00:00 edge-1 sshd[2119]: Failed password for ravi from 198.51.100.92 port 41019 ssh2\n20: 2026-01-01T08:02:48+00:00 edge-1 sshd[2120]: Accepted password for maya from 198.51.100.186 port 41020 ssh2\n21: 2026-01-01T08:03:13+00:00 edge-1 sshd[2121]: Accepted password for sam from 198.51.100.4 port 41021 ssh2\n22: 2026-01-01T08:03:50+00:00 edge-1 sshd[2122]: Accepted password for li from 198.51.100.50 port 41022 ssh2\n23: 2026-01-01T08:04:02+00:00 edge-1 sshd[2123]: Failed password for maya from 198.51.100.79 port 41023 ssh2\n24: 2026-01-01T08:04:49+00:00 edge-1 sshd[2124]: Failed password for ravi from 198.51.100.152 port 41024 ssh2\n25: 2026-01-01T08:04:53+00:00 edge-1 sshd[2125]: Failed password for ravi from 198.51.100.136 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T08:00:30+00:00\"}",
+      "normalized": "2026-01-01T08:00:30+00:00",
+      "prompt_tokens": 1319,
+      "completion_tokens": 22,
+      "verdict": "correct",
+      "duration_seconds": 8.626
+    },
+    {
+      "question_id": "Q04",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the last timestamp of the failed SSH password entries from 203.0.113.238? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 2026-01-01T08:00:10+00:00 edge-1 sshd[2101]: Failed password for sam from 198.51.100.22 port 41001 ssh2\n2: 2026-01-01T08:00:11+00:00 edge-1 sshd[2102]: Accepted password for maya from 198.51.100.69 port 41002 ssh2\n3: 2026-01-01T08:00:12+00:00 edge-1 sshd[2103]: Accepted password for li from 198.51.100.213 port 41003 ssh2\n4: 2026-01-01T08:00:18+00:00 edge-1 sshd[2104]: Accepted password for ravi from 198.51.100.5 port 41004 ssh2\n5: 2026-01-01T08:00:29+00:00 edge-1 sshd[2105]: Accepted password for sam from 198.51.100.114 port 41005 ssh2\n6: 2026-01-01T08:00:30+00:00 edge-1 sshd[2106]: Failed password for ravi from 203.0.113.238 port 41006 ssh2\n7: 2026-01-01T08:00:42+00:00 edge-1 sshd[2107]: Failed password for li from 198.51.100.98 port 41007 ssh2\n8: 2026-01-01T08:00:49+00:00 edge-1 sshd[2108]: Failed password for ravi from 203.0.113.238 port 41008 ssh2\n9: 2026-01-01T08:01:08+00:00 edge-1 sshd[2109]: Failed password for ravi from 203.0.113.238 port 41009 ssh2\n10: 2026-01-01T08:01:16+00:00 edge-1 sshd[2110]: Accepted password for li from 198.51.100.34 port 41010 ssh2\n11: 2026-01-01T08:01:27+00:00 edge-1 sshd[2111]: Failed password for ravi from 203.0.113.238 port 41011 ssh2\n12: 2026-01-01T08:01:33+00:00 edge-1 sshd[2112]: Failed password for maya from 198.51.100.109 port 41012 ssh2\n13: 2026-01-01T08:01:46+00:00 edge-1 sshd[2113]: Failed password for ravi from 203.0.113.238 port 41013 ssh2\n14: 2026-01-01T08:01:50+00:00 edge-1 sshd[2114]: Accepted password for li from 198.51.100.159 port 41014 ssh2\n15: 2026-01-01T08:02:05+00:00 edge-1 sshd[2115]: Failed password for ravi from 203.0.113.238 port 41015 ssh2\n16: 2026-01-01T08:02:09+00:00 edge-1 sshd[2116]: Failed password for li from 198.51.100.117 port 41016 ssh2\n17: 2026-01-01T08:02:15+00:00 edge-1 sshd[2117]: Accepted password for sam from 198.51.100.57 port 41017 ssh2\n18: 2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2\n19: 2026-01-01T08:02:27+00:00 edge-1 sshd[2119]: Failed password for ravi from 198.51.100.92 port 41019 ssh2\n20: 2026-01-01T08:02:48+00:00 edge-1 sshd[2120]: Accepted password for maya from 198.51.100.186 port 41020 ssh2\n21: 2026-01-01T08:03:13+00:00 edge-1 sshd[2121]: Accepted password for sam from 198.51.100.4 port 41021 ssh2\n22: 2026-01-01T08:03:50+00:00 edge-1 sshd[2122]: Accepted password for li from 198.51.100.50 port 41022 ssh2\n23: 2026-01-01T08:04:02+00:00 edge-1 sshd[2123]: Failed password for maya from 198.51.100.79 port 41023 ssh2\n24: 2026-01-01T08:04:49+00:00 edge-1 sshd[2124]: Failed password for ravi from 198.51.100.152 port 41024 ssh2\n25: 2026-01-01T08:04:53+00:00 edge-1 sshd[2125]: Failed password for ravi from 198.51.100.136 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T08:01:49+00:00\"}",
+      "normalized": "2026-01-01T08:01:49+00:00",
+      "prompt_tokens": 1319,
+      "completion_tokens": 22,
+      "verdict": "incorrect",
+      "duration_seconds": 9.015
+    },
+    {
+      "question_id": "Q05",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which username was targeted by the failed SSH password entries from 203.0.113.238?\n\nLog records:\n1: 2026-01-01T08:00:10+00:00 edge-1 sshd[2101]: Failed password for sam from 198.51.100.22 port 41001 ssh2\n2: 2026-01-01T08:00:11+00:00 edge-1 sshd[2102]: Accepted password for maya from 198.51.100.69 port 41002 ssh2\n3: 2026-01-01T08:00:12+00:00 edge-1 sshd[2103]: Accepted password for li from 198.51.100.213 port 41003 ssh2\n4: 2026-01-01T08:00:18+00:00 edge-1 sshd[2104]: Accepted password for ravi from 198.51.100.5 port 41004 ssh2\n5: 2026-01-01T08:00:29+00:00 edge-1 sshd[2105]: Accepted password for sam from 198.51.100.114 port 41005 ssh2\n6: 2026-01-01T08:00:30+00:00 edge-1 sshd[2106]: Failed password for ravi from 203.0.113.238 port 41006 ssh2\n7: 2026-01-01T08:00:42+00:00 edge-1 sshd[2107]: Failed password for li from 198.51.100.98 port 41007 ssh2\n8: 2026-01-01T08:00:49+00:00 edge-1 sshd[2108]: Failed password for ravi from 203.0.113.238 port 41008 ssh2\n9: 2026-01-01T08:01:08+00:00 edge-1 sshd[2109]: Failed password for ravi from 203.0.113.238 port 41009 ssh2\n10: 2026-01-01T08:01:16+00:00 edge-1 sshd[2110]: Accepted password for li from 198.51.100.34 port 41010 ssh2\n11: 2026-01-01T08:01:27+00:00 edge-1 sshd[2111]: Failed password for ravi from 203.0.113.238 port 41011 ssh2\n12: 2026-01-01T08:01:33+00:00 edge-1 sshd[2112]: Failed password for maya from 198.51.100.109 port 41012 ssh2\n13: 2026-01-01T08:01:46+00:00 edge-1 sshd[2113]: Failed password for ravi from 203.0.113.238 port 41013 ssh2\n14: 2026-01-01T08:01:50+00:00 edge-1 sshd[2114]: Accepted password for li from 198.51.100.159 port 41014 ssh2\n15: 2026-01-01T08:02:05+00:00 edge-1 sshd[2115]: Failed password for ravi from 203.0.113.238 port 41015 ssh2\n16: 2026-01-01T08:02:09+00:00 edge-1 sshd[2116]: Failed password for li from 198.51.100.117 port 41016 ssh2\n17: 2026-01-01T08:02:15+00:00 edge-1 sshd[2117]: Accepted password for sam from 198.51.100.57 port 41017 ssh2\n18: 2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2\n19: 2026-01-01T08:02:27+00:00 edge-1 sshd[2119]: Failed password for ravi from 198.51.100.92 port 41019 ssh2\n20: 2026-01-01T08:02:48+00:00 edge-1 sshd[2120]: Accepted password for maya from 198.51.100.186 port 41020 ssh2\n21: 2026-01-01T08:03:13+00:00 edge-1 sshd[2121]: Accepted password for sam from 198.51.100.4 port 41021 ssh2\n22: 2026-01-01T08:03:50+00:00 edge-1 sshd[2122]: Accepted password for li from 198.51.100.50 port 41022 ssh2\n23: 2026-01-01T08:04:02+00:00 edge-1 sshd[2123]: Failed password for maya from 198.51.100.79 port 41023 ssh2\n24: 2026-01-01T08:04:49+00:00 edge-1 sshd[2124]: Failed password for ravi from 198.51.100.152 port 41024 ssh2\n25: 2026-01-01T08:04:53+00:00 edge-1 sshd[2125]: Failed password for ravi from 198.51.100.136 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": \"ravi\"}",
+      "normalized": "ravi",
+      "prompt_tokens": 1306,
+      "completion_tokens": 8,
+      "verdict": "correct",
+      "duration_seconds": 8.433
+    },
+    {
+      "question_id": "Q06",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: How many requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../) appear?\n\nLog records:\n1: 198.51.100.61 - - [01/Jan/2026:09:00:18 +0000] \"GET / HTTP/1.1\" 200 1782 \"-\" \"Mozilla/5.0\"\n2: 203.0.113.95 - - [01/Jan/2026:09:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 188 \"-\" \"Mozilla/5.0\"\n3: 198.51.100.246 - - [01/Jan/2026:09:00:40 +0000] \"GET /index.html HTTP/1.1\" 304 1334 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.64 - - [01/Jan/2026:09:00:44 +0000] \"GET / HTTP/1.1\" 404 1656 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.95 - - [01/Jan/2026:09:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 1311 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.30 - - [01/Jan/2026:09:01:01 +0000] \"GET /docs HTTP/1.1\" 200 309 \"-\" \"Mozilla/5.0\"\n7: 203.0.113.95 - - [01/Jan/2026:09:01:08 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 769 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.95 - - [01/Jan/2026:09:01:27 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 160 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.187 - - [01/Jan/2026:09:01:44 +0000] \"GET /index.html HTTP/1.1\" 404 374 \"-\" \"Mozilla/5.0\"\n10: 203.0.113.95 - - [01/Jan/2026:09:01:46 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 817 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.95 - - [01/Jan/2026:09:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 289 \"-\" \"Mozilla/5.0\"\n12: 203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\"\n13: 198.51.100.244 - - [01/Jan/2026:09:02:29 +0000] \"GET /docs HTTP/1.1\" 304 538 \"-\" \"Mozilla/5.0\"\n14: 198.51.100.170 - - [01/Jan/2026:09:02:34 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 522 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.144 - - [01/Jan/2026:09:03:13 +0000] \"GET /index.html HTTP/1.1\" 404 973 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:09:03:13 +0000] \"GET /docs HTTP/1.1\" 404 748 \"-\" \"Mozilla/5.0\"\n17: 198.51.100.177 - - [01/Jan/2026:09:03:16 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1651 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.21 - - [01/Jan/2026:09:03:18 +0000] \"GET /docs HTTP/1.1\" 404 1369 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.214 - - [01/Jan/2026:09:03:36 +0000] \"GET /docs HTTP/1.1\" 304 555 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.248 - - [01/Jan/2026:09:03:50 +0000] \"GET / HTTP/1.1\" 304 1192 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.111 - - [01/Jan/2026:09:04:05 +0000] \"GET /assets/logo.png HTTP/1.1\" 304 1302 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.139 - - [01/Jan/2026:09:04:17 +0000] \"GET / HTTP/1.1\" 404 993 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.87 - - [01/Jan/2026:09:04:43 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1458 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.228 - - [01/Jan/2026:09:04:48 +0000] \"GET / HTTP/1.1\" 404 841 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.121 - - [01/Jan/2026:09:04:49 +0000] \"GET / HTTP/1.1\" 200 1188 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": 8}",
+      "normalized": 8,
+      "prompt_tokens": 1442,
+      "completion_tokens": 7,
+      "verdict": "incorrect",
+      "duration_seconds": 9.408
+    },
+    {
+      "question_id": "Q07",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which source IP generated the directory traversal requests (literal or URL-encoded ../)?\n\nLog records:\n1: 198.51.100.61 - - [01/Jan/2026:09:00:18 +0000] \"GET / HTTP/1.1\" 200 1782 \"-\" \"Mozilla/5.0\"\n2: 203.0.113.95 - - [01/Jan/2026:09:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 188 \"-\" \"Mozilla/5.0\"\n3: 198.51.100.246 - - [01/Jan/2026:09:00:40 +0000] \"GET /index.html HTTP/1.1\" 304 1334 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.64 - - [01/Jan/2026:09:00:44 +0000] \"GET / HTTP/1.1\" 404 1656 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.95 - - [01/Jan/2026:09:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 1311 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.30 - - [01/Jan/2026:09:01:01 +0000] \"GET /docs HTTP/1.1\" 200 309 \"-\" \"Mozilla/5.0\"\n7: 203.0.113.95 - - [01/Jan/2026:09:01:08 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 769 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.95 - - [01/Jan/2026:09:01:27 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 160 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.187 - - [01/Jan/2026:09:01:44 +0000] \"GET /index.html HTTP/1.1\" 404 374 \"-\" \"Mozilla/5.0\"\n10: 203.0.113.95 - - [01/Jan/2026:09:01:46 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 817 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.95 - - [01/Jan/2026:09:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 289 \"-\" \"Mozilla/5.0\"\n12: 203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\"\n13: 198.51.100.244 - - [01/Jan/2026:09:02:29 +0000] \"GET /docs HTTP/1.1\" 304 538 \"-\" \"Mozilla/5.0\"\n14: 198.51.100.170 - - [01/Jan/2026:09:02:34 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 522 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.144 - - [01/Jan/2026:09:03:13 +0000] \"GET /index.html HTTP/1.1\" 404 973 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:09:03:13 +0000] \"GET /docs HTTP/1.1\" 404 748 \"-\" \"Mozilla/5.0\"\n17: 198.51.100.177 - - [01/Jan/2026:09:03:16 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1651 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.21 - - [01/Jan/2026:09:03:18 +0000] \"GET /docs HTTP/1.1\" 404 1369 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.214 - - [01/Jan/2026:09:03:36 +0000] \"GET /docs HTTP/1.1\" 304 555 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.248 - - [01/Jan/2026:09:03:50 +0000] \"GET / HTTP/1.1\" 304 1192 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.111 - - [01/Jan/2026:09:04:05 +0000] \"GET /assets/logo.png HTTP/1.1\" 304 1302 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.139 - - [01/Jan/2026:09:04:17 +0000] \"GET / HTTP/1.1\" 404 993 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.87 - - [01/Jan/2026:09:04:43 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1458 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.228 - - [01/Jan/2026:09:04:48 +0000] \"GET / HTTP/1.1\" 404 841 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.121 - - [01/Jan/2026:09:04:49 +0000] \"GET / HTTP/1.1\" 200 1188 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"2\"}",
+      "normalized": null,
+      "prompt_tokens": 1433,
+      "completion_tokens": 7,
+      "verdict": "unparseable",
+      "duration_seconds": 9.386
+    },
+    {
+      "question_id": "Q08",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the first timestamp of the requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 198.51.100.61 - - [01/Jan/2026:09:00:18 +0000] \"GET / HTTP/1.1\" 200 1782 \"-\" \"Mozilla/5.0\"\n2: 203.0.113.95 - - [01/Jan/2026:09:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 188 \"-\" \"Mozilla/5.0\"\n3: 198.51.100.246 - - [01/Jan/2026:09:00:40 +0000] \"GET /index.html HTTP/1.1\" 304 1334 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.64 - - [01/Jan/2026:09:00:44 +0000] \"GET / HTTP/1.1\" 404 1656 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.95 - - [01/Jan/2026:09:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 1311 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.30 - - [01/Jan/2026:09:01:01 +0000] \"GET /docs HTTP/1.1\" 200 309 \"-\" \"Mozilla/5.0\"\n7: 203.0.113.95 - - [01/Jan/2026:09:01:08 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 769 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.95 - - [01/Jan/2026:09:01:27 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 160 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.187 - - [01/Jan/2026:09:01:44 +0000] \"GET /index.html HTTP/1.1\" 404 374 \"-\" \"Mozilla/5.0\"\n10: 203.0.113.95 - - [01/Jan/2026:09:01:46 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 817 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.95 - - [01/Jan/2026:09:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 289 \"-\" \"Mozilla/5.0\"\n12: 203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\"\n13: 198.51.100.244 - - [01/Jan/2026:09:02:29 +0000] \"GET /docs HTTP/1.1\" 304 538 \"-\" \"Mozilla/5.0\"\n14: 198.51.100.170 - - [01/Jan/2026:09:02:34 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 522 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.144 - - [01/Jan/2026:09:03:13 +0000] \"GET /index.html HTTP/1.1\" 404 973 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:09:03:13 +0000] \"GET /docs HTTP/1.1\" 404 748 \"-\" \"Mozilla/5.0\"\n17: 198.51.100.177 - - [01/Jan/2026:09:03:16 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1651 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.21 - - [01/Jan/2026:09:03:18 +0000] \"GET /docs HTTP/1.1\" 404 1369 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.214 - - [01/Jan/2026:09:03:36 +0000] \"GET /docs HTTP/1.1\" 304 555 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.248 - - [01/Jan/2026:09:03:50 +0000] \"GET / HTTP/1.1\" 304 1192 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.111 - - [01/Jan/2026:09:04:05 +0000] \"GET /assets/logo.png HTTP/1.1\" 304 1302 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.139 - - [01/Jan/2026:09:04:17 +0000] \"GET / HTTP/1.1\" 404 993 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.87 - - [01/Jan/2026:09:04:43 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1458 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.228 - - [01/Jan/2026:09:04:48 +0000] \"GET / HTTP/1.1\" 404 841 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.121 - - [01/Jan/2026:09:04:49 +0000] \"GET / HTTP/1.1\" 200 1188 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T09:00:30Z\"}",
+      "normalized": "2026-01-01T09:00:30+00:00",
+      "prompt_tokens": 1457,
+      "completion_tokens": 19,
+      "verdict": "correct",
+      "duration_seconds": 10.054
+    },
+    {
+      "question_id": "Q09",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the last timestamp of the requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 198.51.100.61 - - [01/Jan/2026:09:00:18 +0000] \"GET / HTTP/1.1\" 200 1782 \"-\" \"Mozilla/5.0\"\n2: 203.0.113.95 - - [01/Jan/2026:09:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 188 \"-\" \"Mozilla/5.0\"\n3: 198.51.100.246 - - [01/Jan/2026:09:00:40 +0000] \"GET /index.html HTTP/1.1\" 304 1334 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.64 - - [01/Jan/2026:09:00:44 +0000] \"GET / HTTP/1.1\" 404 1656 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.95 - - [01/Jan/2026:09:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 1311 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.30 - - [01/Jan/2026:09:01:01 +0000] \"GET /docs HTTP/1.1\" 200 309 \"-\" \"Mozilla/5.0\"\n7: 203.0.113.95 - - [01/Jan/2026:09:01:08 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 769 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.95 - - [01/Jan/2026:09:01:27 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 160 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.187 - - [01/Jan/2026:09:01:44 +0000] \"GET /index.html HTTP/1.1\" 404 374 \"-\" \"Mozilla/5.0\"\n10: 203.0.113.95 - - [01/Jan/2026:09:01:46 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 817 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.95 - - [01/Jan/2026:09:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 289 \"-\" \"Mozilla/5.0\"\n12: 203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\"\n13: 198.51.100.244 - - [01/Jan/2026:09:02:29 +0000] \"GET /docs HTTP/1.1\" 304 538 \"-\" \"Mozilla/5.0\"\n14: 198.51.100.170 - - [01/Jan/2026:09:02:34 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 522 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.144 - - [01/Jan/2026:09:03:13 +0000] \"GET /index.html HTTP/1.1\" 404 973 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:09:03:13 +0000] \"GET /docs HTTP/1.1\" 404 748 \"-\" \"Mozilla/5.0\"\n17: 198.51.100.177 - - [01/Jan/2026:09:03:16 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1651 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.21 - - [01/Jan/2026:09:03:18 +0000] \"GET /docs HTTP/1.1\" 404 1369 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.214 - - [01/Jan/2026:09:03:36 +0000] \"GET /docs HTTP/1.1\" 304 555 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.248 - - [01/Jan/2026:09:03:50 +0000] \"GET / HTTP/1.1\" 304 1192 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.111 - - [01/Jan/2026:09:04:05 +0000] \"GET /assets/logo.png HTTP/1.1\" 304 1302 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.139 - - [01/Jan/2026:09:04:17 +0000] \"GET / HTTP/1.1\" 404 993 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.87 - - [01/Jan/2026:09:04:43 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1458 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.228 - - [01/Jan/2026:09:04:48 +0000] \"GET / HTTP/1.1\" 404 841 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.121 - - [01/Jan/2026:09:04:49 +0000] \"GET / HTTP/1.1\" 200 1188 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T09:01:46Z\"}",
+      "normalized": "2026-01-01T09:01:46+00:00",
+      "prompt_tokens": 1457,
+      "completion_tokens": 19,
+      "verdict": "incorrect",
+      "duration_seconds": 10.203
+    },
+    {
+      "question_id": "Q10",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which HTTP method was used by the requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../)?\n\nLog records:\n1: 198.51.100.61 - - [01/Jan/2026:09:00:18 +0000] \"GET / HTTP/1.1\" 200 1782 \"-\" \"Mozilla/5.0\"\n2: 203.0.113.95 - - [01/Jan/2026:09:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 188 \"-\" \"Mozilla/5.0\"\n3: 198.51.100.246 - - [01/Jan/2026:09:00:40 +0000] \"GET /index.html HTTP/1.1\" 304 1334 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.64 - - [01/Jan/2026:09:00:44 +0000] \"GET / HTTP/1.1\" 404 1656 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.95 - - [01/Jan/2026:09:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 1311 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.30 - - [01/Jan/2026:09:01:01 +0000] \"GET /docs HTTP/1.1\" 200 309 \"-\" \"Mozilla/5.0\"\n7: 203.0.113.95 - - [01/Jan/2026:09:01:08 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 769 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.95 - - [01/Jan/2026:09:01:27 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 160 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.187 - - [01/Jan/2026:09:01:44 +0000] \"GET /index.html HTTP/1.1\" 404 374 \"-\" \"Mozilla/5.0\"\n10: 203.0.113.95 - - [01/Jan/2026:09:01:46 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 817 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.95 - - [01/Jan/2026:09:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 289 \"-\" \"Mozilla/5.0\"\n12: 203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\"\n13: 198.51.100.244 - - [01/Jan/2026:09:02:29 +0000] \"GET /docs HTTP/1.1\" 304 538 \"-\" \"Mozilla/5.0\"\n14: 198.51.100.170 - - [01/Jan/2026:09:02:34 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 522 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.144 - - [01/Jan/2026:09:03:13 +0000] \"GET /index.html HTTP/1.1\" 404 973 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:09:03:13 +0000] \"GET /docs HTTP/1.1\" 404 748 \"-\" \"Mozilla/5.0\"\n17: 198.51.100.177 - - [01/Jan/2026:09:03:16 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1651 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.21 - - [01/Jan/2026:09:03:18 +0000] \"GET /docs HTTP/1.1\" 404 1369 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.214 - - [01/Jan/2026:09:03:36 +0000] \"GET /docs HTTP/1.1\" 304 555 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.248 - - [01/Jan/2026:09:03:50 +0000] \"GET / HTTP/1.1\" 304 1192 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.111 - - [01/Jan/2026:09:04:05 +0000] \"GET /assets/logo.png HTTP/1.1\" 304 1302 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.139 - - [01/Jan/2026:09:04:17 +0000] \"GET / HTTP/1.1\" 404 993 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.87 - - [01/Jan/2026:09:04:43 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1458 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.228 - - [01/Jan/2026:09:04:48 +0000] \"GET / HTTP/1.1\" 404 841 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.121 - - [01/Jan/2026:09:04:49 +0000] \"GET / HTTP/1.1\" 200 1188 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"GET\"}",
+      "normalized": "GET",
+      "prompt_tokens": 1445,
+      "completion_tokens": 7,
+      "verdict": "correct",
+      "duration_seconds": 9.55
+    },
+    {
+      "question_id": "Q11",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: How many failed SSH password entries from 203.0.113.200 appear?\n\nLog records:\n1: 2026-01-01T10:00:18+00:00 edge-3 sshd[2101]: Failed password for ravi from 198.51.100.126 port 41001 ssh2\n2: 2026-01-01T10:00:30+00:00 edge-3 sshd[2102]: Failed password for maya from 203.0.113.200 port 41002 ssh2\n3: 2026-01-01T10:00:32+00:00 edge-3 sshd[2103]: Accepted password for sam from 198.51.100.164 port 41003 ssh2\n4: 2026-01-01T10:00:49+00:00 edge-3 sshd[2104]: Failed password for maya from 203.0.113.200 port 41004 ssh2\n5: 2026-01-01T10:01:08+00:00 edge-3 sshd[2105]: Failed password for maya from 203.0.113.200 port 41005 ssh2\n6: 2026-01-01T10:01:11+00:00 edge-3 sshd[2106]: Failed password for li from 198.51.100.213 port 41006 ssh2\n7: 2026-01-01T10:01:27+00:00 edge-3 sshd[2107]: Failed password for maya from 203.0.113.200 port 41007 ssh2\n8: 2026-01-01T10:01:28+00:00 edge-3 sshd[2108]: Failed password for sam from 198.51.100.117 port 41008 ssh2\n9: 2026-01-01T10:01:41+00:00 edge-3 sshd[2109]: Accepted password for li from 198.51.100.102 port 41009 ssh2\n10: 2026-01-01T10:01:46+00:00 edge-3 sshd[2110]: Failed password for maya from 203.0.113.200 port 41010 ssh2\n11: 2026-01-01T10:02:05+00:00 edge-3 sshd[2111]: Accepted password for ravi from 198.51.100.80 port 41011 ssh2\n12: 2026-01-01T10:02:05+00:00 edge-3 sshd[2112]: Failed password for maya from 203.0.113.200 port 41012 ssh2\n13: 2026-01-01T10:02:17+00:00 edge-3 sshd[2113]: Failed password for ravi from 198.51.100.98 port 41013 ssh2\n14: 2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2\n15: 2026-01-01T10:02:53+00:00 edge-3 sshd[2115]: Accepted password for li from 198.51.100.199 port 41015 ssh2\n16: 2026-01-01T10:02:59+00:00 edge-3 sshd[2116]: Accepted password for maya from 198.51.100.144 port 41016 ssh2\n17: 2026-01-01T10:03:15+00:00 edge-3 sshd[2117]: Accepted password for ravi from 198.51.100.252 port 41017 ssh2\n18: 2026-01-01T10:03:19+00:00 edge-3 sshd[2118]: Failed password for ravi from 198.51.100.245 port 41018 ssh2\n19: 2026-01-01T10:03:28+00:00 edge-3 sshd[2119]: Accepted password for sam from 198.51.100.237 port 41019 ssh2\n20: 2026-01-01T10:03:38+00:00 edge-3 sshd[2120]: Accepted password for sam from 198.51.100.190 port 41020 ssh2\n21: 2026-01-01T10:03:40+00:00 edge-3 sshd[2121]: Failed password for li from 198.51.100.169 port 41021 ssh2\n22: 2026-01-01T10:04:02+00:00 edge-3 sshd[2122]: Failed password for maya from 198.51.100.34 port 41022 ssh2\n23: 2026-01-01T10:04:26+00:00 edge-3 sshd[2123]: Accepted password for maya from 198.51.100.92 port 41023 ssh2\n24: 2026-01-01T10:04:34+00:00 edge-3 sshd[2124]: Accepted password for sam from 198.51.100.227 port 41024 ssh2\n25: 2026-01-01T10:04:58+00:00 edge-3 sshd[2125]: Accepted password for li from 198.51.100.11 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": 8}",
+      "normalized": 8,
+      "prompt_tokens": 1303,
+      "completion_tokens": 7,
+      "verdict": "incorrect",
+      "duration_seconds": 8.387
+    },
+    {
+      "question_id": "Q12",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which source IP generated at least four failed SSH password attempts?\n\nLog records:\n1: 2026-01-01T10:00:18+00:00 edge-3 sshd[2101]: Failed password for ravi from 198.51.100.126 port 41001 ssh2\n2: 2026-01-01T10:00:30+00:00 edge-3 sshd[2102]: Failed password for maya from 203.0.113.200 port 41002 ssh2\n3: 2026-01-01T10:00:32+00:00 edge-3 sshd[2103]: Accepted password for sam from 198.51.100.164 port 41003 ssh2\n4: 2026-01-01T10:00:49+00:00 edge-3 sshd[2104]: Failed password for maya from 203.0.113.200 port 41004 ssh2\n5: 2026-01-01T10:01:08+00:00 edge-3 sshd[2105]: Failed password for maya from 203.0.113.200 port 41005 ssh2\n6: 2026-01-01T10:01:11+00:00 edge-3 sshd[2106]: Failed password for li from 198.51.100.213 port 41006 ssh2\n7: 2026-01-01T10:01:27+00:00 edge-3 sshd[2107]: Failed password for maya from 203.0.113.200 port 41007 ssh2\n8: 2026-01-01T10:01:28+00:00 edge-3 sshd[2108]: Failed password for sam from 198.51.100.117 port 41008 ssh2\n9: 2026-01-01T10:01:41+00:00 edge-3 sshd[2109]: Accepted password for li from 198.51.100.102 port 41009 ssh2\n10: 2026-01-01T10:01:46+00:00 edge-3 sshd[2110]: Failed password for maya from 203.0.113.200 port 41010 ssh2\n11: 2026-01-01T10:02:05+00:00 edge-3 sshd[2111]: Accepted password for ravi from 198.51.100.80 port 41011 ssh2\n12: 2026-01-01T10:02:05+00:00 edge-3 sshd[2112]: Failed password for maya from 203.0.113.200 port 41012 ssh2\n13: 2026-01-01T10:02:17+00:00 edge-3 sshd[2113]: Failed password for ravi from 198.51.100.98 port 41013 ssh2\n14: 2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2\n15: 2026-01-01T10:02:53+00:00 edge-3 sshd[2115]: Accepted password for li from 198.51.100.199 port 41015 ssh2\n16: 2026-01-01T10:02:59+00:00 edge-3 sshd[2116]: Accepted password for maya from 198.51.100.144 port 41016 ssh2\n17: 2026-01-01T10:03:15+00:00 edge-3 sshd[2117]: Accepted password for ravi from 198.51.100.252 port 41017 ssh2\n18: 2026-01-01T10:03:19+00:00 edge-3 sshd[2118]: Failed password for ravi from 198.51.100.245 port 41018 ssh2\n19: 2026-01-01T10:03:28+00:00 edge-3 sshd[2119]: Accepted password for sam from 198.51.100.237 port 41019 ssh2\n20: 2026-01-01T10:03:38+00:00 edge-3 sshd[2120]: Accepted password for sam from 198.51.100.190 port 41020 ssh2\n21: 2026-01-01T10:03:40+00:00 edge-3 sshd[2121]: Failed password for li from 198.51.100.169 port 41021 ssh2\n22: 2026-01-01T10:04:02+00:00 edge-3 sshd[2122]: Failed password for maya from 198.51.100.34 port 41022 ssh2\n23: 2026-01-01T10:04:26+00:00 edge-3 sshd[2123]: Accepted password for maya from 198.51.100.92 port 41023 ssh2\n24: 2026-01-01T10:04:34+00:00 edge-3 sshd[2124]: Accepted password for sam from 198.51.100.227 port 41024 ssh2\n25: 2026-01-01T10:04:58+00:00 edge-3 sshd[2125]: Accepted password for li from 198.51.100.11 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\n  \"answer\": \"198.51.100.126\"\n}",
+      "normalized": "198.51.100.126",
+      "prompt_tokens": 1298,
+      "completion_tokens": 16,
+      "verdict": "incorrect",
+      "duration_seconds": 9.044
+    },
+    {
+      "question_id": "Q13",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the first timestamp of the failed SSH password entries from 203.0.113.200? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 2026-01-01T10:00:18+00:00 edge-3 sshd[2101]: Failed password for ravi from 198.51.100.126 port 41001 ssh2\n2: 2026-01-01T10:00:30+00:00 edge-3 sshd[2102]: Failed password for maya from 203.0.113.200 port 41002 ssh2\n3: 2026-01-01T10:00:32+00:00 edge-3 sshd[2103]: Accepted password for sam from 198.51.100.164 port 41003 ssh2\n4: 2026-01-01T10:00:49+00:00 edge-3 sshd[2104]: Failed password for maya from 203.0.113.200 port 41004 ssh2\n5: 2026-01-01T10:01:08+00:00 edge-3 sshd[2105]: Failed password for maya from 203.0.113.200 port 41005 ssh2\n6: 2026-01-01T10:01:11+00:00 edge-3 sshd[2106]: Failed password for li from 198.51.100.213 port 41006 ssh2\n7: 2026-01-01T10:01:27+00:00 edge-3 sshd[2107]: Failed password for maya from 203.0.113.200 port 41007 ssh2\n8: 2026-01-01T10:01:28+00:00 edge-3 sshd[2108]: Failed password for sam from 198.51.100.117 port 41008 ssh2\n9: 2026-01-01T10:01:41+00:00 edge-3 sshd[2109]: Accepted password for li from 198.51.100.102 port 41009 ssh2\n10: 2026-01-01T10:01:46+00:00 edge-3 sshd[2110]: Failed password for maya from 203.0.113.200 port 41010 ssh2\n11: 2026-01-01T10:02:05+00:00 edge-3 sshd[2111]: Accepted password for ravi from 198.51.100.80 port 41011 ssh2\n12: 2026-01-01T10:02:05+00:00 edge-3 sshd[2112]: Failed password for maya from 203.0.113.200 port 41012 ssh2\n13: 2026-01-01T10:02:17+00:00 edge-3 sshd[2113]: Failed password for ravi from 198.51.100.98 port 41013 ssh2\n14: 2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2\n15: 2026-01-01T10:02:53+00:00 edge-3 sshd[2115]: Accepted password for li from 198.51.100.199 port 41015 ssh2\n16: 2026-01-01T10:02:59+00:00 edge-3 sshd[2116]: Accepted password for maya from 198.51.100.144 port 41016 ssh2\n17: 2026-01-01T10:03:15+00:00 edge-3 sshd[2117]: Accepted password for ravi from 198.51.100.252 port 41017 ssh2\n18: 2026-01-01T10:03:19+00:00 edge-3 sshd[2118]: Failed password for ravi from 198.51.100.245 port 41018 ssh2\n19: 2026-01-01T10:03:28+00:00 edge-3 sshd[2119]: Accepted password for sam from 198.51.100.237 port 41019 ssh2\n20: 2026-01-01T10:03:38+00:00 edge-3 sshd[2120]: Accepted password for sam from 198.51.100.190 port 41020 ssh2\n21: 2026-01-01T10:03:40+00:00 edge-3 sshd[2121]: Failed password for li from 198.51.100.169 port 41021 ssh2\n22: 2026-01-01T10:04:02+00:00 edge-3 sshd[2122]: Failed password for maya from 198.51.100.34 port 41022 ssh2\n23: 2026-01-01T10:04:26+00:00 edge-3 sshd[2123]: Accepted password for maya from 198.51.100.92 port 41023 ssh2\n24: 2026-01-01T10:04:34+00:00 edge-3 sshd[2124]: Accepted password for sam from 198.51.100.227 port 41024 ssh2\n25: 2026-01-01T10:04:58+00:00 edge-3 sshd[2125]: Accepted password for li from 198.51.100.11 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T10:00:30+00:00\"}",
+      "normalized": "2026-01-01T10:00:30+00:00",
+      "prompt_tokens": 1319,
+      "completion_tokens": 22,
+      "verdict": "correct",
+      "duration_seconds": 9.479
+    },
+    {
+      "question_id": "Q14",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the last timestamp of the failed SSH password entries from 203.0.113.200? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 2026-01-01T10:00:18+00:00 edge-3 sshd[2101]: Failed password for ravi from 198.51.100.126 port 41001 ssh2\n2: 2026-01-01T10:00:30+00:00 edge-3 sshd[2102]: Failed password for maya from 203.0.113.200 port 41002 ssh2\n3: 2026-01-01T10:00:32+00:00 edge-3 sshd[2103]: Accepted password for sam from 198.51.100.164 port 41003 ssh2\n4: 2026-01-01T10:00:49+00:00 edge-3 sshd[2104]: Failed password for maya from 203.0.113.200 port 41004 ssh2\n5: 2026-01-01T10:01:08+00:00 edge-3 sshd[2105]: Failed password for maya from 203.0.113.200 port 41005 ssh2\n6: 2026-01-01T10:01:11+00:00 edge-3 sshd[2106]: Failed password for li from 198.51.100.213 port 41006 ssh2\n7: 2026-01-01T10:01:27+00:00 edge-3 sshd[2107]: Failed password for maya from 203.0.113.200 port 41007 ssh2\n8: 2026-01-01T10:01:28+00:00 edge-3 sshd[2108]: Failed password for sam from 198.51.100.117 port 41008 ssh2\n9: 2026-01-01T10:01:41+00:00 edge-3 sshd[2109]: Accepted password for li from 198.51.100.102 port 41009 ssh2\n10: 2026-01-01T10:01:46+00:00 edge-3 sshd[2110]: Failed password for maya from 203.0.113.200 port 41010 ssh2\n11: 2026-01-01T10:02:05+00:00 edge-3 sshd[2111]: Accepted password for ravi from 198.51.100.80 port 41011 ssh2\n12: 2026-01-01T10:02:05+00:00 edge-3 sshd[2112]: Failed password for maya from 203.0.113.200 port 41012 ssh2\n13: 2026-01-01T10:02:17+00:00 edge-3 sshd[2113]: Failed password for ravi from 198.51.100.98 port 41013 ssh2\n14: 2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2\n15: 2026-01-01T10:02:53+00:00 edge-3 sshd[2115]: Accepted password for li from 198.51.100.199 port 41015 ssh2\n16: 2026-01-01T10:02:59+00:00 edge-3 sshd[2116]: Accepted password for maya from 198.51.100.144 port 41016 ssh2\n17: 2026-01-01T10:03:15+00:00 edge-3 sshd[2117]: Accepted password for ravi from 198.51.100.252 port 41017 ssh2\n18: 2026-01-01T10:03:19+00:00 edge-3 sshd[2118]: Failed password for ravi from 198.51.100.245 port 41018 ssh2\n19: 2026-01-01T10:03:28+00:00 edge-3 sshd[2119]: Accepted password for sam from 198.51.100.237 port 41019 ssh2\n20: 2026-01-01T10:03:38+00:00 edge-3 sshd[2120]: Accepted password for sam from 198.51.100.190 port 41020 ssh2\n21: 2026-01-01T10:03:40+00:00 edge-3 sshd[2121]: Failed password for li from 198.51.100.169 port 41021 ssh2\n22: 2026-01-01T10:04:02+00:00 edge-3 sshd[2122]: Failed password for maya from 198.51.100.34 port 41022 ssh2\n23: 2026-01-01T10:04:26+00:00 edge-3 sshd[2123]: Accepted password for maya from 198.51.100.92 port 41023 ssh2\n24: 2026-01-01T10:04:34+00:00 edge-3 sshd[2124]: Accepted password for sam from 198.51.100.227 port 41024 ssh2\n25: 2026-01-01T10:04:58+00:00 edge-3 sshd[2125]: Accepted password for li from 198.51.100.11 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T10:02:53+00:00\"}",
+      "normalized": "2026-01-01T10:02:53+00:00",
+      "prompt_tokens": 1319,
+      "completion_tokens": 22,
+      "verdict": "incorrect",
+      "duration_seconds": 9.389
+    },
+    {
+      "question_id": "Q15",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which username was targeted by the failed SSH password entries from 203.0.113.200?\n\nLog records:\n1: 2026-01-01T10:00:18+00:00 edge-3 sshd[2101]: Failed password for ravi from 198.51.100.126 port 41001 ssh2\n2: 2026-01-01T10:00:30+00:00 edge-3 sshd[2102]: Failed password for maya from 203.0.113.200 port 41002 ssh2\n3: 2026-01-01T10:00:32+00:00 edge-3 sshd[2103]: Accepted password for sam from 198.51.100.164 port 41003 ssh2\n4: 2026-01-01T10:00:49+00:00 edge-3 sshd[2104]: Failed password for maya from 203.0.113.200 port 41004 ssh2\n5: 2026-01-01T10:01:08+00:00 edge-3 sshd[2105]: Failed password for maya from 203.0.113.200 port 41005 ssh2\n6: 2026-01-01T10:01:11+00:00 edge-3 sshd[2106]: Failed password for li from 198.51.100.213 port 41006 ssh2\n7: 2026-01-01T10:01:27+00:00 edge-3 sshd[2107]: Failed password for maya from 203.0.113.200 port 41007 ssh2\n8: 2026-01-01T10:01:28+00:00 edge-3 sshd[2108]: Failed password for sam from 198.51.100.117 port 41008 ssh2\n9: 2026-01-01T10:01:41+00:00 edge-3 sshd[2109]: Accepted password for li from 198.51.100.102 port 41009 ssh2\n10: 2026-01-01T10:01:46+00:00 edge-3 sshd[2110]: Failed password for maya from 203.0.113.200 port 41010 ssh2\n11: 2026-01-01T10:02:05+00:00 edge-3 sshd[2111]: Accepted password for ravi from 198.51.100.80 port 41011 ssh2\n12: 2026-01-01T10:02:05+00:00 edge-3 sshd[2112]: Failed password for maya from 203.0.113.200 port 41012 ssh2\n13: 2026-01-01T10:02:17+00:00 edge-3 sshd[2113]: Failed password for ravi from 198.51.100.98 port 41013 ssh2\n14: 2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2\n15: 2026-01-01T10:02:53+00:00 edge-3 sshd[2115]: Accepted password for li from 198.51.100.199 port 41015 ssh2\n16: 2026-01-01T10:02:59+00:00 edge-3 sshd[2116]: Accepted password for maya from 198.51.100.144 port 41016 ssh2\n17: 2026-01-01T10:03:15+00:00 edge-3 sshd[2117]: Accepted password for ravi from 198.51.100.252 port 41017 ssh2\n18: 2026-01-01T10:03:19+00:00 edge-3 sshd[2118]: Failed password for ravi from 198.51.100.245 port 41018 ssh2\n19: 2026-01-01T10:03:28+00:00 edge-3 sshd[2119]: Accepted password for sam from 198.51.100.237 port 41019 ssh2\n20: 2026-01-01T10:03:38+00:00 edge-3 sshd[2120]: Accepted password for sam from 198.51.100.190 port 41020 ssh2\n21: 2026-01-01T10:03:40+00:00 edge-3 sshd[2121]: Failed password for li from 198.51.100.169 port 41021 ssh2\n22: 2026-01-01T10:04:02+00:00 edge-3 sshd[2122]: Failed password for maya from 198.51.100.34 port 41022 ssh2\n23: 2026-01-01T10:04:26+00:00 edge-3 sshd[2123]: Accepted password for maya from 198.51.100.92 port 41023 ssh2\n24: 2026-01-01T10:04:34+00:00 edge-3 sshd[2124]: Accepted password for sam from 198.51.100.227 port 41024 ssh2\n25: 2026-01-01T10:04:58+00:00 edge-3 sshd[2125]: Accepted password for li from 198.51.100.11 port 41025 ssh2"
+        }
+      ],
+      "raw": "{\"answer\": \"maya\"}",
+      "normalized": "maya",
+      "prompt_tokens": 1306,
+      "completion_tokens": 7,
+      "verdict": "correct",
+      "duration_seconds": 8.333
+    },
+    {
+      "question_id": "Q16",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: How many requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../) appear?\n\nLog records:\n1: 198.51.100.216 - - [01/Jan/2026:11:00:12 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 338 \"-\" \"Mozilla/5.0\"\n2: 198.51.100.214 - - [01/Jan/2026:11:00:18 +0000] \"GET / HTTP/1.1\" 200 139 \"-\" \"Mozilla/5.0\"\n3: 203.0.113.228 - - [01/Jan/2026:11:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1348 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.117 - - [01/Jan/2026:11:00:32 +0000] \"GET / HTTP/1.1\" 200 1351 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.228 - - [01/Jan/2026:11:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 404 565 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.204 - - [01/Jan/2026:11:00:54 +0000] \"GET /docs HTTP/1.1\" 200 847 \"-\" \"Mozilla/5.0\"\n7: 198.51.100.84 - - [01/Jan/2026:11:00:58 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 970 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.228 - - [01/Jan/2026:11:01:08 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 603 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.9 - - [01/Jan/2026:11:01:18 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1333 \"-\" \"Mozilla/5.0\"\n10: 198.51.100.128 - - [01/Jan/2026:11:01:20 +0000] \"GET / HTTP/1.1\" 404 291 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.228 - - [01/Jan/2026:11:01:27 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 1767 \"-\" \"Mozilla/5.0\"\n12: 198.51.100.74 - - [01/Jan/2026:11:01:45 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1384 \"-\" \"Mozilla/5.0\"\n13: 203.0.113.228 - - [01/Jan/2026:11:01:46 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1172 \"-\" \"Mozilla/5.0\"\n14: 203.0.113.228 - - [01/Jan/2026:11:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1519 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.172 - - [01/Jan/2026:11:02:06 +0000] \"GET /assets/logo.png HTTP/1.1\" 404 633 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:11:02:15 +0000] \"GET /index.html HTTP/1.1\" 404 624 \"-\" \"Mozilla/5.0\"\n17: 203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.157 - - [01/Jan/2026:11:02:51 +0000] \"GET / HTTP/1.1\" 200 538 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.54 - - [01/Jan/2026:11:02:52 +0000] \"GET / HTTP/1.1\" 404 1507 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.206 - - [01/Jan/2026:11:03:12 +0000] \"GET /index.html HTTP/1.1\" 200 452 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.30 - - [01/Jan/2026:11:03:29 +0000] \"GET /index.html HTTP/1.1\" 304 1201 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.184 - - [01/Jan/2026:11:03:55 +0000] \"GET /index.html HTTP/1.1\" 200 403 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.79 - - [01/Jan/2026:11:04:05 +0000] \"GET /docs HTTP/1.1\" 404 1107 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.21 - - [01/Jan/2026:11:04:19 +0000] \"GET /index.html HTTP/1.1\" 200 1595 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.37 - - [01/Jan/2026:11:04:27 +0000] \"GET /index.html HTTP/1.1\" 304 758 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": 8}",
+      "normalized": 8,
+      "prompt_tokens": 1470,
+      "completion_tokens": 7,
+      "verdict": "incorrect",
+      "duration_seconds": 9.125
+    },
+    {
+      "question_id": "Q17",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which source IP generated the directory traversal requests (literal or URL-encoded ../)?\n\nLog records:\n1: 198.51.100.216 - - [01/Jan/2026:11:00:12 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 338 \"-\" \"Mozilla/5.0\"\n2: 198.51.100.214 - - [01/Jan/2026:11:00:18 +0000] \"GET / HTTP/1.1\" 200 139 \"-\" \"Mozilla/5.0\"\n3: 203.0.113.228 - - [01/Jan/2026:11:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1348 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.117 - - [01/Jan/2026:11:00:32 +0000] \"GET / HTTP/1.1\" 200 1351 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.228 - - [01/Jan/2026:11:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 404 565 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.204 - - [01/Jan/2026:11:00:54 +0000] \"GET /docs HTTP/1.1\" 200 847 \"-\" \"Mozilla/5.0\"\n7: 198.51.100.84 - - [01/Jan/2026:11:00:58 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 970 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.228 - - [01/Jan/2026:11:01:08 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 603 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.9 - - [01/Jan/2026:11:01:18 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1333 \"-\" \"Mozilla/5.0\"\n10: 198.51.100.128 - - [01/Jan/2026:11:01:20 +0000] \"GET / HTTP/1.1\" 404 291 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.228 - - [01/Jan/2026:11:01:27 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 1767 \"-\" \"Mozilla/5.0\"\n12: 198.51.100.74 - - [01/Jan/2026:11:01:45 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1384 \"-\" \"Mozilla/5.0\"\n13: 203.0.113.228 - - [01/Jan/2026:11:01:46 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1172 \"-\" \"Mozilla/5.0\"\n14: 203.0.113.228 - - [01/Jan/2026:11:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1519 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.172 - - [01/Jan/2026:11:02:06 +0000] \"GET /assets/logo.png HTTP/1.1\" 404 633 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:11:02:15 +0000] \"GET /index.html HTTP/1.1\" 404 624 \"-\" \"Mozilla/5.0\"\n17: 203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.157 - - [01/Jan/2026:11:02:51 +0000] \"GET / HTTP/1.1\" 200 538 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.54 - - [01/Jan/2026:11:02:52 +0000] \"GET / HTTP/1.1\" 404 1507 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.206 - - [01/Jan/2026:11:03:12 +0000] \"GET /index.html HTTP/1.1\" 200 452 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.30 - - [01/Jan/2026:11:03:29 +0000] \"GET /index.html HTTP/1.1\" 304 1201 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.184 - - [01/Jan/2026:11:03:55 +0000] \"GET /index.html HTTP/1.1\" 200 403 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.79 - - [01/Jan/2026:11:04:05 +0000] \"GET /docs HTTP/1.1\" 404 1107 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.21 - - [01/Jan/2026:11:04:19 +0000] \"GET /index.html HTTP/1.1\" 200 1595 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.37 - - [01/Jan/2026:11:04:27 +0000] \"GET /index.html HTTP/1.1\" 304 758 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"3,5,7,13,17,19,21,23,25\"}",
+      "normalized": null,
+      "prompt_tokens": 1461,
+      "completion_tokens": 23,
+      "verdict": "unparseable",
+      "duration_seconds": 10.039
+    },
+    {
+      "question_id": "Q18",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the first timestamp of the requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 198.51.100.216 - - [01/Jan/2026:11:00:12 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 338 \"-\" \"Mozilla/5.0\"\n2: 198.51.100.214 - - [01/Jan/2026:11:00:18 +0000] \"GET / HTTP/1.1\" 200 139 \"-\" \"Mozilla/5.0\"\n3: 203.0.113.228 - - [01/Jan/2026:11:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1348 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.117 - - [01/Jan/2026:11:00:32 +0000] \"GET / HTTP/1.1\" 200 1351 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.228 - - [01/Jan/2026:11:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 404 565 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.204 - - [01/Jan/2026:11:00:54 +0000] \"GET /docs HTTP/1.1\" 200 847 \"-\" \"Mozilla/5.0\"\n7: 198.51.100.84 - - [01/Jan/2026:11:00:58 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 970 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.228 - - [01/Jan/2026:11:01:08 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 603 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.9 - - [01/Jan/2026:11:01:18 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1333 \"-\" \"Mozilla/5.0\"\n10: 198.51.100.128 - - [01/Jan/2026:11:01:20 +0000] \"GET / HTTP/1.1\" 404 291 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.228 - - [01/Jan/2026:11:01:27 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 1767 \"-\" \"Mozilla/5.0\"\n12: 198.51.100.74 - - [01/Jan/2026:11:01:45 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1384 \"-\" \"Mozilla/5.0\"\n13: 203.0.113.228 - - [01/Jan/2026:11:01:46 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1172 \"-\" \"Mozilla/5.0\"\n14: 203.0.113.228 - - [01/Jan/2026:11:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1519 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.172 - - [01/Jan/2026:11:02:06 +0000] \"GET /assets/logo.png HTTP/1.1\" 404 633 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:11:02:15 +0000] \"GET /index.html HTTP/1.1\" 404 624 \"-\" \"Mozilla/5.0\"\n17: 203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.157 - - [01/Jan/2026:11:02:51 +0000] \"GET / HTTP/1.1\" 200 538 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.54 - - [01/Jan/2026:11:02:52 +0000] \"GET / HTTP/1.1\" 404 1507 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.206 - - [01/Jan/2026:11:03:12 +0000] \"GET /index.html HTTP/1.1\" 200 452 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.30 - - [01/Jan/2026:11:03:29 +0000] \"GET /index.html HTTP/1.1\" 304 1201 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.184 - - [01/Jan/2026:11:03:55 +0000] \"GET /index.html HTTP/1.1\" 200 403 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.79 - - [01/Jan/2026:11:04:05 +0000] \"GET /docs HTTP/1.1\" 404 1107 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.21 - - [01/Jan/2026:11:04:19 +0000] \"GET /index.html HTTP/1.1\" 200 1595 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.37 - - [01/Jan/2026:11:04:27 +0000] \"GET /index.html HTTP/1.1\" 304 758 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T11:00:30+00:00\"}",
+      "normalized": "2026-01-01T11:00:30+00:00",
+      "prompt_tokens": 1485,
+      "completion_tokens": 22,
+      "verdict": "correct",
+      "duration_seconds": 10.473
+    },
+    {
+      "question_id": "Q19",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: What is the last timestamp of the requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.\n\nLog records:\n1: 198.51.100.216 - - [01/Jan/2026:11:00:12 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 338 \"-\" \"Mozilla/5.0\"\n2: 198.51.100.214 - - [01/Jan/2026:11:00:18 +0000] \"GET / HTTP/1.1\" 200 139 \"-\" \"Mozilla/5.0\"\n3: 203.0.113.228 - - [01/Jan/2026:11:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1348 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.117 - - [01/Jan/2026:11:00:32 +0000] \"GET / HTTP/1.1\" 200 1351 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.228 - - [01/Jan/2026:11:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 404 565 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.204 - - [01/Jan/2026:11:00:54 +0000] \"GET /docs HTTP/1.1\" 200 847 \"-\" \"Mozilla/5.0\"\n7: 198.51.100.84 - - [01/Jan/2026:11:00:58 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 970 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.228 - - [01/Jan/2026:11:01:08 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 603 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.9 - - [01/Jan/2026:11:01:18 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1333 \"-\" \"Mozilla/5.0\"\n10: 198.51.100.128 - - [01/Jan/2026:11:01:20 +0000] \"GET / HTTP/1.1\" 404 291 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.228 - - [01/Jan/2026:11:01:27 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 1767 \"-\" \"Mozilla/5.0\"\n12: 198.51.100.74 - - [01/Jan/2026:11:01:45 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1384 \"-\" \"Mozilla/5.0\"\n13: 203.0.113.228 - - [01/Jan/2026:11:01:46 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1172 \"-\" \"Mozilla/5.0\"\n14: 203.0.113.228 - - [01/Jan/2026:11:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1519 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.172 - - [01/Jan/2026:11:02:06 +0000] \"GET /assets/logo.png HTTP/1.1\" 404 633 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:11:02:15 +0000] \"GET /index.html HTTP/1.1\" 404 624 \"-\" \"Mozilla/5.0\"\n17: 203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.157 - - [01/Jan/2026:11:02:51 +0000] \"GET / HTTP/1.1\" 200 538 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.54 - - [01/Jan/2026:11:02:52 +0000] \"GET / HTTP/1.1\" 404 1507 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.206 - - [01/Jan/2026:11:03:12 +0000] \"GET /index.html HTTP/1.1\" 200 452 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.30 - - [01/Jan/2026:11:03:29 +0000] \"GET /index.html HTTP/1.1\" 304 1201 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.184 - - [01/Jan/2026:11:03:55 +0000] \"GET /index.html HTTP/1.1\" 200 403 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.79 - - [01/Jan/2026:11:04:05 +0000] \"GET /docs HTTP/1.1\" 404 1107 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.21 - - [01/Jan/2026:11:04:19 +0000] \"GET /index.html HTTP/1.1\" 200 1595 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.37 - - [01/Jan/2026:11:04:27 +0000] \"GET /index.html HTTP/1.1\" 304 758 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"2026-01-01T11:00:30+00:00\"}",
+      "normalized": "2026-01-01T11:00:30+00:00",
+      "prompt_tokens": 1485,
+      "completion_tokens": 22,
+      "verdict": "incorrect",
+      "duration_seconds": 10.693
+    },
+    {
+      "question_id": "Q20",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question using only the synthetic log records. Return exactly one JSON object with key answer and no other keys. Use a JSON integer for counts, a string for other answers. Do not include an explanation."
+        },
+        {
+          "role": "user",
+          "content": "Question: Which HTTP method was used by the requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../)?\n\nLog records:\n1: 198.51.100.216 - - [01/Jan/2026:11:00:12 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 338 \"-\" \"Mozilla/5.0\"\n2: 198.51.100.214 - - [01/Jan/2026:11:00:18 +0000] \"GET / HTTP/1.1\" 200 139 \"-\" \"Mozilla/5.0\"\n3: 203.0.113.228 - - [01/Jan/2026:11:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1348 \"-\" \"Mozilla/5.0\"\n4: 198.51.100.117 - - [01/Jan/2026:11:00:32 +0000] \"GET / HTTP/1.1\" 200 1351 \"-\" \"Mozilla/5.0\"\n5: 203.0.113.228 - - [01/Jan/2026:11:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 404 565 \"-\" \"Mozilla/5.0\"\n6: 198.51.100.204 - - [01/Jan/2026:11:00:54 +0000] \"GET /docs HTTP/1.1\" 200 847 \"-\" \"Mozilla/5.0\"\n7: 198.51.100.84 - - [01/Jan/2026:11:00:58 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 970 \"-\" \"Mozilla/5.0\"\n8: 203.0.113.228 - - [01/Jan/2026:11:01:08 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 603 \"-\" \"Mozilla/5.0\"\n9: 198.51.100.9 - - [01/Jan/2026:11:01:18 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1333 \"-\" \"Mozilla/5.0\"\n10: 198.51.100.128 - - [01/Jan/2026:11:01:20 +0000] \"GET / HTTP/1.1\" 404 291 \"-\" \"Mozilla/5.0\"\n11: 203.0.113.228 - - [01/Jan/2026:11:01:27 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 1767 \"-\" \"Mozilla/5.0\"\n12: 198.51.100.74 - - [01/Jan/2026:11:01:45 +0000] \"GET /assets/logo.png HTTP/1.1\" 200 1384 \"-\" \"Mozilla/5.0\"\n13: 203.0.113.228 - - [01/Jan/2026:11:01:46 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1172 \"-\" \"Mozilla/5.0\"\n14: 203.0.113.228 - - [01/Jan/2026:11:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1519 \"-\" \"Mozilla/5.0\"\n15: 198.51.100.172 - - [01/Jan/2026:11:02:06 +0000] \"GET /assets/logo.png HTTP/1.1\" 404 633 \"-\" \"Mozilla/5.0\"\n16: 198.51.100.43 - - [01/Jan/2026:11:02:15 +0000] \"GET /index.html HTTP/1.1\" 404 624 \"-\" \"Mozilla/5.0\"\n17: 203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\"\n18: 198.51.100.157 - - [01/Jan/2026:11:02:51 +0000] \"GET / HTTP/1.1\" 200 538 \"-\" \"Mozilla/5.0\"\n19: 198.51.100.54 - - [01/Jan/2026:11:02:52 +0000] \"GET / HTTP/1.1\" 404 1507 \"-\" \"Mozilla/5.0\"\n20: 198.51.100.206 - - [01/Jan/2026:11:03:12 +0000] \"GET /index.html HTTP/1.1\" 200 452 \"-\" \"Mozilla/5.0\"\n21: 198.51.100.30 - - [01/Jan/2026:11:03:29 +0000] \"GET /index.html HTTP/1.1\" 304 1201 \"-\" \"Mozilla/5.0\"\n22: 198.51.100.184 - - [01/Jan/2026:11:03:55 +0000] \"GET /index.html HTTP/1.1\" 200 403 \"-\" \"Mozilla/5.0\"\n23: 198.51.100.79 - - [01/Jan/2026:11:04:05 +0000] \"GET /docs HTTP/1.1\" 404 1107 \"-\" \"Mozilla/5.0\"\n24: 198.51.100.21 - - [01/Jan/2026:11:04:19 +0000] \"GET /index.html HTTP/1.1\" 200 1595 \"-\" \"Mozilla/5.0\"\n25: 198.51.100.37 - - [01/Jan/2026:11:04:27 +0000] \"GET /index.html HTTP/1.1\" 304 758 \"-\" \"Mozilla/5.0\""
+        }
+      ],
+      "raw": "{\"answer\": \"GET\"}",
+      "normalized": "GET",
+      "prompt_tokens": 1473,
+      "completion_tokens": 7,
+      "verdict": "correct",
+      "duration_seconds": 9.699
+    }
+  ],
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "finished_at": "2026-12-23T11:46:25.023789+00:00",
+  "counts": {
+    "correct": 8,
+    "incorrect": 9,
+    "unparseable": 3,
+    "endpoint_failure": 0
+  },
+  "accuracy": 0.4
+}

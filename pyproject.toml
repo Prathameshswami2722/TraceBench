@@ -1,0 +1,35 @@
+[project]
+name = "tracebench"
+version = "0.2.0"
+description = "Synthetic SOC log reasoning benchmark"
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "pytest==8.4.1",
+  "coverage==7.9.1",
+  "ruff==0.11.13",
+  "mypy==1.16.1",
+  "matplotlib==3.10.3",
+]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.mypy]
+python_version = "3.13"
+check_untyped_defs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.coverage.run]
+branch = true
+source = ["tracebench"]

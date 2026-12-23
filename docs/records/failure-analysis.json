@@ -1,0 +1,450 @@
+{
+  "run_id": "f71d00bf-76b1-41c3-9e69-954fdae076fe",
+  "original_counts": {
+    "correct": 8,
+    "incorrect": 9,
+    "unparseable": 3,
+    "endpoint_failure": 0
+  },
+  "original_accuracy": 0.4,
+  "parser_v2_counts": {
+    "incorrect": 10,
+    "correct": 8,
+    "unparseable": 2
+  },
+  "parser_v2_accuracy": 0.4,
+  "failures": [
+    {
+      "question_id": "Q01",
+      "incident": "brute_force",
+      "question_type": "count",
+      "raw_response": "{\"answer\": \"8\"}",
+      "expected": 7,
+      "parsed": null,
+      "original_verdict": "unparseable",
+      "v2_verdict": "incorrect",
+      "v2_parsed": 8,
+      "category": "output formatting failure",
+      "explanation": "Canonical numeric string can be recovered with parser v2; value is scored independently.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 6,
+          "record": "2026-01-01T08:00:30+00:00 edge-1 sshd[2106]: Failed password for ravi from 203.0.113.238 port 41006 ssh2"
+        },
+        {
+          "line": 8,
+          "record": "2026-01-01T08:00:49+00:00 edge-1 sshd[2108]: Failed password for ravi from 203.0.113.238 port 41008 ssh2"
+        },
+        {
+          "line": 9,
+          "record": "2026-01-01T08:01:08+00:00 edge-1 sshd[2109]: Failed password for ravi from 203.0.113.238 port 41009 ssh2"
+        },
+        {
+          "line": 11,
+          "record": "2026-01-01T08:01:27+00:00 edge-1 sshd[2111]: Failed password for ravi from 203.0.113.238 port 41011 ssh2"
+        },
+        {
+          "line": 13,
+          "record": "2026-01-01T08:01:46+00:00 edge-1 sshd[2113]: Failed password for ravi from 203.0.113.238 port 41013 ssh2"
+        },
+        {
+          "line": 15,
+          "record": "2026-01-01T08:02:05+00:00 edge-1 sshd[2115]: Failed password for ravi from 203.0.113.238 port 41015 ssh2"
+        },
+        {
+          "line": 18,
+          "record": "2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2"
+        }
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "incident": "brute_force",
+      "question_type": "ip",
+      "raw_response": "{\n  \"answer\": \"198.51.100.22\"\n}",
+      "expected": "203.0.113.238",
+      "parsed": "198.51.100.22",
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": "198.51.100.22",
+      "category": "incorrect source attribution",
+      "explanation": "Returned IP appears in unrelated background records.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 6,
+          "record": "2026-01-01T08:00:30+00:00 edge-1 sshd[2106]: Failed password for ravi from 203.0.113.238 port 41006 ssh2"
+        },
+        {
+          "line": 8,
+          "record": "2026-01-01T08:00:49+00:00 edge-1 sshd[2108]: Failed password for ravi from 203.0.113.238 port 41008 ssh2"
+        },
+        {
+          "line": 9,
+          "record": "2026-01-01T08:01:08+00:00 edge-1 sshd[2109]: Failed password for ravi from 203.0.113.238 port 41009 ssh2"
+        },
+        {
+          "line": 11,
+          "record": "2026-01-01T08:01:27+00:00 edge-1 sshd[2111]: Failed password for ravi from 203.0.113.238 port 41011 ssh2"
+        },
+        {
+          "line": 13,
+          "record": "2026-01-01T08:01:46+00:00 edge-1 sshd[2113]: Failed password for ravi from 203.0.113.238 port 41013 ssh2"
+        },
+        {
+          "line": 15,
+          "record": "2026-01-01T08:02:05+00:00 edge-1 sshd[2115]: Failed password for ravi from 203.0.113.238 port 41015 ssh2"
+        },
+        {
+          "line": 18,
+          "record": "2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2"
+        }
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "incident": "brute_force",
+      "question_type": "last",
+      "raw_response": "{\"answer\": \"2026-01-01T08:01:49+00:00\"}",
+      "expected": "2026-01-01T08:02:24+00:00",
+      "parsed": "2026-01-01T08:01:49+00:00",
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": "2026-01-01T08:01:49+00:00",
+      "category": "temporal reasoning error",
+      "explanation": "Returned timestamp differs from the required extreme.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 18,
+          "record": "2026-01-01T08:02:24+00:00 edge-1 sshd[2118]: Failed password for ravi from 203.0.113.238 port 41018 ssh2"
+        }
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "incident": "path_traversal",
+      "question_type": "count",
+      "raw_response": "{\"answer\": 8}",
+      "expected": 7,
+      "parsed": 8,
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": 8,
+      "category": "counting error",
+      "explanation": "Returned count differs from recomputed number of matching records.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 2,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 188 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 5,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 1311 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 7,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:01:08 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 769 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 8,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:01:27 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 160 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 10,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:01:46 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 817 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 11,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 289 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 12,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\""
+        }
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "incident": "path_traversal",
+      "question_type": "ip",
+      "raw_response": "{\"answer\": \"2\"}",
+      "expected": "203.0.113.95",
+      "parsed": null,
+      "original_verdict": "unparseable",
+      "v2_verdict": "unparseable",
+      "v2_parsed": null,
+      "category": "output formatting failure",
+      "explanation": "Reply does not contain a valid typed answer.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 2,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 188 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 5,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 1311 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 7,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:01:08 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 769 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 8,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:01:27 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 160 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 10,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:01:46 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 403 817 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 11,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 289 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 12,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\""
+        }
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "incident": "path_traversal",
+      "question_type": "last",
+      "raw_response": "{\"answer\": \"2026-01-01T09:01:46Z\"}",
+      "expected": "2026-01-01T09:02:24+00:00",
+      "parsed": "2026-01-01T09:01:46+00:00",
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": "2026-01-01T09:01:46+00:00",
+      "category": "temporal reasoning error",
+      "explanation": "Returned timestamp differs from the required extreme.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 12,
+          "record": "203.0.113.95 - - [01/Jan/2026:09:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 427 \"-\" \"Mozilla/5.0\""
+        }
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "incident": "brute_force",
+      "question_type": "count",
+      "raw_response": "{\"answer\": 8}",
+      "expected": 7,
+      "parsed": 8,
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": 8,
+      "category": "counting error",
+      "explanation": "Returned count differs from recomputed number of matching records.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 2,
+          "record": "2026-01-01T10:00:30+00:00 edge-3 sshd[2102]: Failed password for maya from 203.0.113.200 port 41002 ssh2"
+        },
+        {
+          "line": 4,
+          "record": "2026-01-01T10:00:49+00:00 edge-3 sshd[2104]: Failed password for maya from 203.0.113.200 port 41004 ssh2"
+        },
+        {
+          "line": 5,
+          "record": "2026-01-01T10:01:08+00:00 edge-3 sshd[2105]: Failed password for maya from 203.0.113.200 port 41005 ssh2"
+        },
+        {
+          "line": 7,
+          "record": "2026-01-01T10:01:27+00:00 edge-3 sshd[2107]: Failed password for maya from 203.0.113.200 port 41007 ssh2"
+        },
+        {
+          "line": 10,
+          "record": "2026-01-01T10:01:46+00:00 edge-3 sshd[2110]: Failed password for maya from 203.0.113.200 port 41010 ssh2"
+        },
+        {
+          "line": 12,
+          "record": "2026-01-01T10:02:05+00:00 edge-3 sshd[2112]: Failed password for maya from 203.0.113.200 port 41012 ssh2"
+        },
+        {
+          "line": 14,
+          "record": "2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2"
+        }
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "incident": "brute_force",
+      "question_type": "ip",
+      "raw_response": "{\n  \"answer\": \"198.51.100.126\"\n}",
+      "expected": "203.0.113.200",
+      "parsed": "198.51.100.126",
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": "198.51.100.126",
+      "category": "incorrect source attribution",
+      "explanation": "Returned IP appears in unrelated background records.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 2,
+          "record": "2026-01-01T10:00:30+00:00 edge-3 sshd[2102]: Failed password for maya from 203.0.113.200 port 41002 ssh2"
+        },
+        {
+          "line": 4,
+          "record": "2026-01-01T10:00:49+00:00 edge-3 sshd[2104]: Failed password for maya from 203.0.113.200 port 41004 ssh2"
+        },
+        {
+          "line": 5,
+          "record": "2026-01-01T10:01:08+00:00 edge-3 sshd[2105]: Failed password for maya from 203.0.113.200 port 41005 ssh2"
+        },
+        {
+          "line": 7,
+          "record": "2026-01-01T10:01:27+00:00 edge-3 sshd[2107]: Failed password for maya from 203.0.113.200 port 41007 ssh2"
+        },
+        {
+          "line": 10,
+          "record": "2026-01-01T10:01:46+00:00 edge-3 sshd[2110]: Failed password for maya from 203.0.113.200 port 41010 ssh2"
+        },
+        {
+          "line": 12,
+          "record": "2026-01-01T10:02:05+00:00 edge-3 sshd[2112]: Failed password for maya from 203.0.113.200 port 41012 ssh2"
+        },
+        {
+          "line": 14,
+          "record": "2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2"
+        }
+      ]
+    },
+    {
+      "question_id": "Q14",
+      "incident": "brute_force",
+      "question_type": "last",
+      "raw_response": "{\"answer\": \"2026-01-01T10:02:53+00:00\"}",
+      "expected": "2026-01-01T10:02:24+00:00",
+      "parsed": "2026-01-01T10:02:53+00:00",
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": "2026-01-01T10:02:53+00:00",
+      "category": "temporal reasoning error",
+      "explanation": "Returned timestamp differs from the required extreme.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 14,
+          "record": "2026-01-01T10:02:24+00:00 edge-3 sshd[2114]: Failed password for maya from 203.0.113.200 port 41014 ssh2"
+        }
+      ]
+    },
+    {
+      "question_id": "Q16",
+      "incident": "path_traversal",
+      "question_type": "count",
+      "raw_response": "{\"answer\": 8}",
+      "expected": 7,
+      "parsed": 8,
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": 8,
+      "category": "counting error",
+      "explanation": "Returned count differs from recomputed number of matching records.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 3,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1348 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 5,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 404 565 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 8,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:01:08 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 603 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 11,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:01:27 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 1767 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 13,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:01:46 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1172 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 14,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1519 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 17,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\""
+        }
+      ]
+    },
+    {
+      "question_id": "Q17",
+      "incident": "path_traversal",
+      "question_type": "ip",
+      "raw_response": "{\"answer\": \"3,5,7,13,17,19,21,23,25\"}",
+      "expected": "203.0.113.228",
+      "parsed": null,
+      "original_verdict": "unparseable",
+      "v2_verdict": "unparseable",
+      "v2_parsed": null,
+      "category": "output formatting failure",
+      "explanation": "Reply does not contain a valid typed answer.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 3,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:00:30 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1348 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 5,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:00:49 +0000] \"GET /files/../../etc/passwd HTTP/1.1\" 404 565 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 8,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:01:08 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 603 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 11,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:01:27 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 404 1767 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 13,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:01:46 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1172 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 14,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:02:05 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 1519 \"-\" \"Mozilla/5.0\""
+        },
+        {
+          "line": 17,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\""
+        }
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "incident": "path_traversal",
+      "question_type": "last",
+      "raw_response": "{\"answer\": \"2026-01-01T11:00:30+00:00\"}",
+      "expected": "2026-01-01T11:02:24+00:00",
+      "parsed": "2026-01-01T11:00:30+00:00",
+      "original_verdict": "incorrect",
+      "v2_verdict": "incorrect",
+      "v2_parsed": "2026-01-01T11:00:30+00:00",
+      "category": "temporal reasoning error",
+      "explanation": "Returned timestamp differs from the required extreme.",
+      "confidence": "high for observable mismatch; internal cause unknown",
+      "evidence": [
+        {
+          "line": 17,
+          "record": "203.0.113.228 - - [01/Jan/2026:11:02:24 +0000] \"GET /files/..%2F..%2Fetc/passwd HTTP/1.1\" 403 511 \"-\" \"Mozilla/5.0\""
+        }
+      ]
+    }
+  ]
+}

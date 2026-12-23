@@ -1,0 +1,5 @@
+# Dataset identity depends on exact UTF-8 LF log bytes.
+* text=auto eol=lf
+*.log text eol=lf
+*.json text eol=lf
+*.png binary

@@ -1,0 +1,66 @@
+[
+  {
+    "mutation": "expected answer changed",
+    "question_id": "Q01",
+    "expected_detection": true,
+    "detected": true,
+    "passed": true,
+    "detail": "Recomputed answer=7, evidence=[6, 8, 9, 11, 13, 15, 18]"
+  },
+  {
+    "mutation": "evidence reference replaced",
+    "question_id": "Q01",
+    "expected_detection": true,
+    "detected": true,
+    "passed": true,
+    "detail": "Recomputed answer=7, evidence=[6, 8, 9, 11, 13, 15, 18]"
+  },
+  {
+    "mutation": "supporting record removed",
+    "question_id": "Q01",
+    "expected_detection": true,
+    "detected": true,
+    "passed": true,
+    "detail": "Recomputed answer=6, evidence=[7, 8, 10, 12, 14, 17]"
+  },
+  {
+    "mutation": "supporting timestamp changed",
+    "question_id": "Q03",
+    "expected_detection": true,
+    "detected": true,
+    "passed": true,
+    "detail": "Recomputed answer=2026-01-01T08:00:29+00:00, evidence=[6]"
+  },
+  {
+    "mutation": "second qualifying source introduced",
+    "question_id": "Q02",
+    "expected_detection": true,
+    "detected": true,
+    "passed": true,
+    "detail": "Ambiguous answer for Q02: ['192.0.2.249', '203.0.113.238']"
+  },
+  {
+    "mutation": "relevant username changed",
+    "question_id": "Q05",
+    "expected_detection": true,
+    "detected": true,
+    "passed": true,
+    "detail": "Ambiguous answer for Q05: ['changed_user', 'ravi']"
+  },
+  {
+    "mutation": "irrelevant event appended",
+    "question_id": "Q01",
+    "expected_detection": false,
+    "detected": false,
+    "passed": true,
+    "detail": "Recomputed answer=7, evidence=[6, 8, 9, 11, 13, 15, 18]"
+  },
+  {
+    "mutation": "private predicate replaced",
+    "question_id": "Q01",
+    "expected_detection": false,
+    "detected": false,
+    "passed": true,
+    "detail": "Recomputed answer=7, evidence=[6, 8, 9, 11, 13, 15, 18]"
+  }
+]

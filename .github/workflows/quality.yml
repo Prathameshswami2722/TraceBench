@@ -1,0 +1,25 @@
+name: Offline quality checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.9.18"
+      - run: uv sync --locked --python 3.13
+      - run: uv run ruff format --check tracebench tests scripts
+      - run: uv run ruff check tracebench tests scripts
+      - run: uv run mypy tracebench
+      - run: uv run coverage run -m pytest
+      - run: uv run coverage report -m
+      - run: uv run coverage xml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage.xml

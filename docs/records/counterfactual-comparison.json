@@ -1,0 +1,121 @@
+{
+  "baseline_run": "f71d00bf-76b1-41c3-9e69-954fdae076fe",
+  "transformed_run": "74d0a95d-4c64-462c-818d-ccec9d7e54e9",
+  "baseline_unique_accuracy": 0.4,
+  "groups": {
+    "all": {
+      "planned": 78,
+      "pairs": 78,
+      "baseline_correct": 32,
+      "transformed_correct": 33,
+      "baseline_accuracy": 0.41025641025641024,
+      "transformed_accuracy": 0.4230769230769231,
+      "paired_correctness": 0.38461538461538464,
+      "correct_invariance": 0.9545454545454546,
+      "invariance_eligible": 22,
+      "sensitivity_to_relevant_changes": 0.9,
+      "sensitivity_eligible": 10,
+      "accuracy_degradation": -0.01282051282051282,
+      "correct_to_incorrect": 0.0625,
+      "incorrect_to_correct": 0.06521739130434782,
+      "both_correct": 30
+    },
+    "noise": {
+      "planned": 20,
+      "pairs": 20,
+      "baseline_correct": 8,
+      "transformed_correct": 7,
+      "baseline_accuracy": 0.4,
+      "transformed_accuracy": 0.35,
+      "paired_correctness": 0.35,
+      "correct_invariance": 0.875,
+      "invariance_eligible": 8,
+      "sensitivity_to_relevant_changes": null,
+      "sensitivity_eligible": 0,
+      "accuracy_degradation": 0.05,
+      "correct_to_incorrect": 0.125,
+      "incorrect_to_correct": 0.0,
+      "both_correct": 7
+    },
+    "relevant": {
+      "planned": 20,
+      "pairs": 20,
+      "baseline_correct": 8,
+      "transformed_correct": 8,
+      "baseline_accuracy": 0.4,
+      "transformed_accuracy": 0.4,
+      "paired_correctness": 0.35,
+      "correct_invariance": null,
+      "invariance_eligible": 0,
+      "sensitivity_to_relevant_changes": 0.875,
+      "sensitivity_eligible": 8,
+      "accuracy_degradation": 0.0,
+      "correct_to_incorrect": 0.125,
+      "incorrect_to_correct": 0.08333333333333333,
+      "both_correct": 7
+    },
+    "rename": {
+      "planned": 20,
+      "pairs": 20,
+      "baseline_correct": 8,
+      "transformed_correct": 10,
+      "baseline_accuracy": 0.4,
+      "transformed_accuracy": 0.5,
+      "paired_correctness": 0.4,
+      "correct_invariance": 1.0,
+      "invariance_eligible": 6,
+      "sensitivity_to_relevant_changes": 1.0,
+      "sensitivity_eligible": 2,
+      "accuracy_degradation": -0.1,
+      "correct_to_incorrect": 0.0,
+      "incorrect_to_correct": 0.16666666666666666,
+      "both_correct": 8
+    },
+    "position": {
+      "planned": 18,
+      "pairs": 18,
+      "baseline_correct": 8,
+      "transformed_correct": 8,
+      "baseline_accuracy": 0.4444444444444444,
+      "transformed_accuracy": 0.4444444444444444,
+      "paired_correctness": 0.4444444444444444,
+      "correct_invariance": 1.0,
+      "invariance_eligible": 8,
+      "sensitivity_to_relevant_changes": null,
+      "sensitivity_eligible": 0,
+      "accuracy_degradation": 0.0,
+      "correct_to_incorrect": 0.0,
+      "incorrect_to_correct": 0.0,
+      "both_correct": 8
+    }
+  },
+  "parent_macro": {
+    "parents": 20,
+    "baseline_accuracy": 0.4,
+    "transformed_accuracy": 0.4125
+  },
+  "windows": {
+    "window-1.log": {
+      "pairs": 20,
+      "baseline_correct": 8,
+      "transformed_correct": 7
+    },
+    "window-2.log": {
+      "pairs": 20,
+      "baseline_correct": 8,
+      "transformed_correct": 9
+    },
+    "window-3.log": {
+      "pairs": 19,
+      "baseline_correct": 8,
+      "transformed_correct": 9
+    },
+    "window-4.log": {
+      "pairs": 19,
+      "baseline_correct": 8,
+      "transformed_correct": 8
+    }
+  },
+  "status": "complete",
+  "related_observations": "Repeated parents and four log windows; descriptive paired rates only."
+}

@@ -1,0 +1,15 @@
+{
+  "attempted": 20,
+  "planned": 20,
+  "status": "complete",
+  "answer_accuracy": 0.45,
+  "joint_accuracy": 0.05,
+  "mean_precision": 0.20249999999999999,
+  "mean_recall": 0.48571428571428565,
+  "mean_f1": 0.2420292207792208,
+  "correct_with_insufficient_evidence": 5,
+  "invalid_references": 0,
+  "malformed_evidence_cases": 9,
+  "duplicate_references": 0,
+  "correct_with_nonexact_evidence": 8
+}

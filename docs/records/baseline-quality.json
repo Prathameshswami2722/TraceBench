@@ -1,0 +1,40 @@
+{
+  "dataset_id": "5086bc1c855c4b0718bd878669c3b740b8d22b1ac07c4da059720c4477c55634",
+  "generator_version": "1.0.0",
+  "seed": 23,
+  "configuration": {},
+  "log_volume": 100,
+  "questions": 20,
+  "incident_distribution": {
+    "brute_force": 10,
+    "path_traversal": 10
+  },
+  "planted_incidents": {
+    "brute_force": 2,
+    "path_traversal": 2
+  },
+  "question_types": {
+    "count": 4,
+    "ip": 4,
+    "timestamp": 8,
+    "text": 4
+  },
+  "evidence_density": 0.184,
+  "checks": {
+    "integer_seed": true,
+    "nonempty": true,
+    "unique_ids": true,
+    "unique_scoped_questions": true,
+    "valid_difficulty": true,
+    "complete_scopes": true
+  },
+  "failures": [],
+  "warnings": [],
+  "valid": true,
+  "file_sha256": {
+    "window-1.log": "db58ae34303bb6eb39b16c128c6eb8d19de56ceb3e7d0560f7fbb43e6a62c70c",
+    "window-2.log": "ef950b7fc38d3d1afa6fc1989736c7e98622046363e8a12e131af1b1e78a321f",
+    "window-3.log": "5aa6d7c98a58cbf625761a2b85c761a84f8c7e902b0c5967a1e14475018e421d",
+    "window-4.log": "f35fab44b1788dd65bdf10446c905bdfb3c88060ce26f916f60af2a0ec1acbcf"
+  }
+}

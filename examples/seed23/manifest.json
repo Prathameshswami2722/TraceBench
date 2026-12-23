@@ -1,0 +1,462 @@
+{
+  "generator_version": "1.0.0",
+  "seed": 23,
+  "difficulty": "easy",
+  "attacks": [
+    {
+      "kind": "brute_force",
+      "file": "window-1.log",
+      "source": "203.0.113.238",
+      "target": "ravi",
+      "evidence": [
+        6,
+        8,
+        9,
+        11,
+        13,
+        15,
+        18
+      ]
+    },
+    {
+      "kind": "path_traversal",
+      "file": "window-2.log",
+      "source": "203.0.113.95",
+      "target": "/etc/passwd",
+      "evidence": [
+        2,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "kind": "brute_force",
+      "file": "window-3.log",
+      "source": "203.0.113.200",
+      "target": "maya",
+      "evidence": [
+        2,
+        4,
+        5,
+        7,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "kind": "path_traversal",
+      "file": "window-4.log",
+      "source": "203.0.113.228",
+      "target": "/etc/passwd",
+      "evidence": [
+        3,
+        5,
+        8,
+        11,
+        13,
+        14,
+        17
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "How many failed SSH password entries from 203.0.113.238 appear?",
+      "file": "window-1.log",
+      "answer_type": "count",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.238"
+      },
+      "expected": 7,
+      "evidence": [
+        6,
+        8,
+        9,
+        11,
+        13,
+        15,
+        18
+      ]
+    },
+    {
+      "id": "Q02",
+      "text": "Which source IP generated at least four failed SSH password attempts?",
+      "file": "window-1.log",
+      "answer_type": "ip",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force"
+      },
+      "expected": "203.0.113.238",
+      "evidence": [
+        6,
+        8,
+        9,
+        11,
+        13,
+        15,
+        18
+      ]
+    },
+    {
+      "id": "Q03",
+      "text": "What is the first timestamp of the failed SSH password entries from 203.0.113.238? Use ISO 8601 UTC with +00:00.",
+      "file": "window-1.log",
+      "answer_type": "timestamp",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.238"
+      },
+      "expected": "2026-01-01T08:00:30+00:00",
+      "evidence": [
+        6
+      ]
+    },
+    {
+      "id": "Q04",
+      "text": "What is the last timestamp of the failed SSH password entries from 203.0.113.238? Use ISO 8601 UTC with +00:00.",
+      "file": "window-1.log",
+      "answer_type": "timestamp",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.238"
+      },
+      "expected": "2026-01-01T08:02:24+00:00",
+      "evidence": [
+        18
+      ]
+    },
+    {
+      "id": "Q05",
+      "text": "Which username was targeted by the failed SSH password entries from 203.0.113.238?",
+      "file": "window-1.log",
+      "answer_type": "text",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.238",
+        "field": "user"
+      },
+      "expected": "ravi",
+      "evidence": [
+        6,
+        8,
+        9,
+        11,
+        13,
+        15,
+        18
+      ]
+    },
+    {
+      "id": "Q06",
+      "text": "How many requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../) appear?",
+      "file": "window-2.log",
+      "answer_type": "count",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.95"
+      },
+      "expected": 7,
+      "evidence": [
+        2,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "Q07",
+      "text": "Which source IP generated the directory traversal requests (literal or URL-encoded ../)?",
+      "file": "window-2.log",
+      "answer_type": "ip",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal"
+      },
+      "expected": "203.0.113.95",
+      "evidence": [
+        2,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "Q08",
+      "text": "What is the first timestamp of the requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.",
+      "file": "window-2.log",
+      "answer_type": "timestamp",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.95"
+      },
+      "expected": "2026-01-01T09:00:30+00:00",
+      "evidence": [
+        2
+      ]
+    },
+    {
+      "id": "Q09",
+      "text": "What is the last timestamp of the requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.",
+      "file": "window-2.log",
+      "answer_type": "timestamp",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.95"
+      },
+      "expected": "2026-01-01T09:02:24+00:00",
+      "evidence": [
+        12
+      ]
+    },
+    {
+      "id": "Q10",
+      "text": "Which HTTP method was used by the requests from 203.0.113.95 containing directory traversal (literal or URL-encoded ../)?",
+      "file": "window-2.log",
+      "answer_type": "text",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.95",
+        "field": "method"
+      },
+      "expected": "GET",
+      "evidence": [
+        2,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "Q11",
+      "text": "How many failed SSH password entries from 203.0.113.200 appear?",
+      "file": "window-3.log",
+      "answer_type": "count",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.200"
+      },
+      "expected": 7,
+      "evidence": [
+        2,
+        4,
+        5,
+        7,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "Q12",
+      "text": "Which source IP generated at least four failed SSH password attempts?",
+      "file": "window-3.log",
+      "answer_type": "ip",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force"
+      },
+      "expected": "203.0.113.200",
+      "evidence": [
+        2,
+        4,
+        5,
+        7,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "Q13",
+      "text": "What is the first timestamp of the failed SSH password entries from 203.0.113.200? Use ISO 8601 UTC with +00:00.",
+      "file": "window-3.log",
+      "answer_type": "timestamp",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.200"
+      },
+      "expected": "2026-01-01T10:00:30+00:00",
+      "evidence": [
+        2
+      ]
+    },
+    {
+      "id": "Q14",
+      "text": "What is the last timestamp of the failed SSH password entries from 203.0.113.200? Use ISO 8601 UTC with +00:00.",
+      "file": "window-3.log",
+      "answer_type": "timestamp",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.200"
+      },
+      "expected": "2026-01-01T10:02:24+00:00",
+      "evidence": [
+        14
+      ]
+    },
+    {
+      "id": "Q15",
+      "text": "Which username was targeted by the failed SSH password entries from 203.0.113.200?",
+      "file": "window-3.log",
+      "answer_type": "text",
+      "attack_type": "brute_force",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "brute_force",
+        "ip": "203.0.113.200",
+        "field": "user"
+      },
+      "expected": "maya",
+      "evidence": [
+        2,
+        4,
+        5,
+        7,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "Q16",
+      "text": "How many requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../) appear?",
+      "file": "window-4.log",
+      "answer_type": "count",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.228"
+      },
+      "expected": 7,
+      "evidence": [
+        3,
+        5,
+        8,
+        11,
+        13,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "Q17",
+      "text": "Which source IP generated the directory traversal requests (literal or URL-encoded ../)?",
+      "file": "window-4.log",
+      "answer_type": "ip",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal"
+      },
+      "expected": "203.0.113.228",
+      "evidence": [
+        3,
+        5,
+        8,
+        11,
+        13,
+        14,
+        17
+      ]
+    },
+    {
+      "id": "Q18",
+      "text": "What is the first timestamp of the requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.",
+      "file": "window-4.log",
+      "answer_type": "timestamp",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.228"
+      },
+      "expected": "2026-01-01T11:00:30+00:00",
+      "evidence": [
+        3
+      ]
+    },
+    {
+      "id": "Q19",
+      "text": "What is the last timestamp of the requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../)? Use ISO 8601 UTC with +00:00.",
+      "file": "window-4.log",
+      "answer_type": "timestamp",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.228"
+      },
+      "expected": "2026-01-01T11:02:24+00:00",
+      "evidence": [
+        17
+      ]
+    },
+    {
+      "id": "Q20",
+      "text": "Which HTTP method was used by the requests from 203.0.113.228 containing directory traversal (literal or URL-encoded ../)?",
+      "file": "window-4.log",
+      "answer_type": "text",
+      "attack_type": "path_traversal",
+      "difficulty": "easy",
+      "predicate": {
+        "kind": "path_traversal",
+        "ip": "203.0.113.228",
+        "field": "method"
+      },
+      "expected": "GET",
+      "evidence": [
+        3,
+        5,
+        8,
+        11,
+        13,
+        14,
+        17
+      ]
+    }
+  ],
+  "dataset_id": "5086bc1c855c4b0718bd878669c3b740b8d22b1ac07c4da059720c4477c55634"
+}
