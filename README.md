@@ -164,7 +164,7 @@ uv run coverage run -m pytest
 uv run coverage report -m
 ```
 
-Latest local checks: **35 tests passed**, 88.49% combined line-and-branch coverage, clean Ruff formatting and lint, and zero mypy issues across 13 core source files. The test suite is independent of Ollama. A [GitHub Actions workflow](.github/workflows/quality.yml) configures the same quality checks on Linux; remote CI has yet to run.
+Latest local checks: **35 tests passed**, 88.49% combined line-and-branch coverage, clean Ruff formatting and lint, and zero mypy issues across 13 core source files. The test suite is independent of Ollama. The [GitHub Actions workflow](.github/workflows/quality.yml) runs the same checks on Linux. The [initial publication CI run](https://github.com/Prathameshswami2722/TraceBench/actions/runs/51338665713) passed all 35 tests and quality checks.
 
 ## Current limitations and roadmap
 

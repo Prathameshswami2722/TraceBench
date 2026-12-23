@@ -31,7 +31,7 @@ Reviewed the original domain, generator, verifier, benchmark, CLI, tests and loc
 - Quality checks reparse each short scope per question; the five questions per scope and current bounds keep this simple and inspectable. Checkpoint rewrite cost grows with the run JSON size. If larger datasets become a bottleneck, use parsed-record caching and transactional storage during later milestones.
 - POSIX file locking supports the intended local macOS/Linux environment. Cross-platform locking remains a later packaging consideration.
 
-The workflow is present as a configuration file in this workspace; local equivalent commands have been run. Remote CI execution, clean machine installation and release packaging remain unverified.
+The workflow runs the same checks as the local review. The initial [GitHub Actions publication run](https://github.com/Prathameshswami2722/TraceBench/actions/runs/51338665713) passed on Linux; clean-machine release installation and packaging remain future checks.
 
 ## Publication-readiness fixes
 
@@ -40,4 +40,4 @@ The workflow is present as a configuration file in this workspace; local equival
 - Git attributes enforce LF for deterministic data and mark PNG charts binary. Published examples retain the original recorded bytes.
 - Private instructions, local working records, model-run duplicates, virtual environments and caches are excluded from publication.
 
-The publication preview was staged into an isolated Git index and checked out without private instructions or local data. A fresh virtual environment was installed from the pinned, cached dependencies, then the documented quality checks ran successfully: 35 offline tests passed, Ruff format/lint passed, mypy reported no issues, and combined coverage was 88.49%. Offline report recomputation exactly matched the saved JSON reports. All five PNGs reproduced pixel-for-pixel in the pinned environment. This verifies the selected source files on the local macOS environment; a clean-machine inference installation and remote CI remain future checks.
+The publication preview was staged into an isolated Git index and checked out without private instructions or local data. A fresh virtual environment was installed from the pinned, cached dependencies, then the documented quality checks ran successfully: 35 offline tests passed, Ruff format/lint passed, mypy reported no issues, and combined coverage was 88.49%. Offline report recomputation exactly matched the saved JSON reports. All five PNGs reproduced pixel-for-pixel in the pinned environment. This verifies the selected source files on the local macOS environment. The subsequent publication CI workflow passed on Linux; a clean-machine inference installation remains a future check.
